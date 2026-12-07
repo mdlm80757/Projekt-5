@@ -1,0 +1,599 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+body {
+    background-color: #ffffff;
+    color: #092D50;
+}
+
+
+
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #EAF4FF;
+    
+    
+}
+
+.selfback-logo{
+    width: 180px;
+    height: 50px;
+    margin-left: 10px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #092D50;
+    font-size: 24px;
+    font-weight: 600;
+    
+}
+
+.menu{
+    display: flex;
+    gap: 40px;
+
+}
+
+.menu-button{
+    display: none;
+    background: none;
+    border: none;
+    color: #EAF4FF;
+    font-size: 26px;
+    cursor: pointer;
+
+}
+
+
+.container{
+    width: 100%;
+}
+
+
+
+.hero{
+    display: flex;
+}
+
+
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 50%;
+    color: #ffffff;
+    background-image: url("../img/boejede-rektangel.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 25px;
+    padding-bottom: 45px;
+    z-index: 2;
+   
+}
+
+
+
+.hero-text h1{
+    font-weight: 700;
+    font-size: 42px;
+   
+}
+
+
+.hero-text p{
+    line-height: 1.6;
+    font-size: 24px;
+}
+
+
+.ny-linje{
+    display: block;
+}
+
+
+.hero-billede{
+    margin-left: -54px;
+    
+}
+
+.hero-billede img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+
+}
+
+
+.primary-button{
+    display: flex;
+    gap: 40px;
+    margin-top: 10px;
+ 
+}
+
+.komigang-btn{
+    width: 160px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid #ffffff;
+    background-color:#2F80ED;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.laesmere-btn{
+    width: 160px;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid #EAF4FF;
+    background: #EAF4FF;
+    color: #092D50;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+
+    
+}
+
+
+.popup{
+    display: none;
+    position: fixed;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #ffffff;
+    z-index: 20;
+    box-sizing: border-box;
+    
+}
+
+
+.popup-indhold{
+    position: relative;
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-sizing: border-box;
+
+}
+
+
+.luk-popup{
+    position: absolute;
+    top: 40px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    color: #092D50;
+
+}
+
+
+.mobil-mockup{
+    width: 80px;
+    margin-bottom: 12px;
+   
+}
+
+
+.popup-indhold h2{
+    color: #092D50;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+
+.popup-indhold p{
+    color: #092D50;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+
+.popup-indhold h3{
+    color: #092D50;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+
+
+.popup-knap{
+    display: block;
+    text-decoration: none;
+    padding: 15px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+
+.popup-blaa{
+    background-color: #2F80ED;
+    color: #ffffff;
+}
+
+
+.popup-lys{
+    background-color: #2F80ED;
+    color: #ffffff;
+}
+
+
+.popup-slogan{
+    margin-top: 25px;
+    font-size: 14px;
+    color: #d1d1d1;
+
+}
+
+.godkendelser-box{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    margin-bottom: 80px;
+}
+
+.godkendelser-box img{
+    width: 75%;
+}
+
+
+
+.saadan-virker-selfback{
+    text-align: center;
+    padding-bottom: 60px;
+ 
+}
+.saadan-virker-selfback h2{
+    font-size: 32px;
+    padding-bottom: 50px;
+    
+}
+.steps{
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+}
+
+.step1,
+.step2,
+.step3{
+    width: 250px;
+
+}
+
+.step1 img, 
+.step2 img,
+.step3 img{
+    width: 98px;
+}
+
+
+.cirkel{
+    width: 160px;
+    height: 160px;
+    background-color: #EAF4FF;
+    border-radius: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:0 auto 15px;
+
+
+
+}
+.step1 h3,
+.step2 h3,
+.step3 h3{
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.step1 p,
+.step2 p,
+.step3 p{
+    font-size: 15px;
+}
+
+
+.pil img{
+    width: 70px;
+}
+
+.pil{
+    margin-top: 65px;
+
+  
+}
+
+
+.brugeroplevelse{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 60px;
+}
+
+
+.anbefalings-indhold{
+    display: flex;
+    border-radius: 20px;
+    width: 1100px;
+    max-width: 74%;
+    background-color: #EAF4FF;
+    overflow: hidden;
+
+}
+
+.bruger-billede{
+    width: 100%;
+}
+
+
+.bruger-billede img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+   
+
+}
+
+.anbefalings-tekst{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    padding: 15px;
+   
+}
+
+
+.anbefalings-tekst h2{
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.anbefalings-tekst p{
+    font-size: 20px;
+    line-height: 1.6;
+    font-weight: 500;
+    max-width: 500px;
+}
+
+
+.person{
+    font-style:italic;
+    font-weight: 600;
+    color: #000000;
+    opacity: 41%;
+
+}
+
+.stjerner{
+    width: 105px;
+    margin-top: -40px;
+
+    
+}
+
+
+.komigang{
+   background-color: #092D50;
+   color: #ffffff;
+   text-align: center;
+   padding: 50px;
+   
+
+}
+
+
+.komigang-indhold{   
+ margin: 0 auto;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 25px;
+}
+
+.komigang-indhold h2{
+    font-size: 42px;
+}
+
+.komigang-indhold p{
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+.komigang button{
+    width: 160px;
+    height: 40px;
+    border-radius: 10px;
+    border:#2F80ED;
+    background-color:#2F80ED;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.komigang .slogan{
+    font-size: 16px;
+    color:  #d1d1d1;
+}
+
+
+.footer{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    padding: 60px;
+}
+
+
+.footer-logo img{
+    width: 180px;
+    height: 50px;
+    margin-left: -25px;
+    margin-top: 30px;
+}
+
+
+.kontakt-indhold, 
+.information-indhold{
+    display: flex;
+    flex-direction: column;
+    margin-right: 200px;
+    gap: 15px;
+}
+
+
+.kontakt-indhold h4, 
+.information-indhold h4{
+    font-size: 16px;
+    font-weight: 700;
+
+}
+
+
+.kontakt-indhold p, 
+.information-indhold p{
+    font-size: 16px;
+}
+
+
+
+
+.copyright{
+    text-align: center;
+    font-size: 12px;
+    color: #6C6A6A;
+    padding-bottom: 20px;
+}
+
+@media (max-width: 768px){
+   
+    .navbar{
+    position: relative;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+   }
+
+   .selfback-logo{
+    width: 150px;
+    height: auto;
+   }
+
+
+.menu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #EAF4FF;
+    flex-direction: column;
+    z-index: 100;
+  
+
+}
+
+.menu-button{
+    display: block;
+    font-size: 30px;
+    color: #092D50;
+    cursor: pointer;
+    border: none;
+    background: none;
+    cursor: pointer;
+
+}
+
+
+.menu.active{
+    display: flex;
+}
+
+
+
+.menu a{
+    display: block;
+    font-size: 26px;
+    padding: 15px;
+    width: 100%;
+    text-align: center;
+
+}
+
+
+.hero{
+    flex-direction: column-reverse;
+}
+
+.hero-text{
+    width: 100%;
+
+}
+
+.hero-billede{
+    margin-left: 0;
+    width: 100%;
+}
+
+
+.hero-billede img{
+    width: 100%;
+    border-radius: 20px;
+
+}
+
+.hero-text p{
+    font-size: 18px;
+}
+
+.primary-button{
+    flex-direction: column;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
