@@ -1,3 +1,6 @@
+<!DOCTYPE html>
+<html lang="da">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -6,26 +9,28 @@
 </head>
 <body>
 
- <!-- HEADER / NAVIGATION -->
-	
-<header class="header">
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+        <a class="logo" href="index.html" aria-label="SelfBack - Forside">
+            <img src="filer/selfbacksymbol.png" alt="">
+            <span>SelfBack</span>
+        </a>
 
-    <a href="index.html" class="logo">
-        <img src="img/selfback-logo.svg" alt="SelfBack logo">
-    </a>
+        <button class="menu-toggle" type="button" aria-label="Åbn navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-    <button class="menu-toggle" id="menuToggle"> 
-        ☰
-    </button>
-
-    <nav class="navigation" id="navigation">
-        <a href="index.html">Om SelfBack</a>
-        <a href="borgere.html">Til borgere</a>
-        <a href="behandlere.html">Til behandlere</a>
-        <a href="faq.html">FAQ</a>
-    </nav>
-
-</header>
+        <nav aria-label="Hovednavigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Om SelfBack</a></li>
+                <li><a href="borgere.html">Til borgere</a></li>
+                <li><a href="behandlere.html" aria-current="page">Til behandlere</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <!-- HERO -->
     <section class="hero">
@@ -35,7 +40,7 @@
             <h1>En digital støtte til dine patienter</h1>
         </div>
 
-        <img src="filer/Omsorgsfuld digital sundhedsrådgivning.png" alt="Sundhedsprofessionel viser en digital sundhedsløsning til en ældre borger">
+        <img src="filer/herobillede.png" alt="Sundhedsprofessionel viser en digital sundhedsløsning til en ældre borger">
     </section>
 
     <!-- ICON BOXES -->
@@ -162,8 +167,8 @@
             <h2>SelfBack er anbefalet af Lægemiddelstyrelsen</h2>
 
             <p>
-                SelfBack er blandt de første sundhedsapps, der er blevet
-                anbefalet gennem Nævnet for Sundhedsapps og er optaget på sundhed.dk.
+                SelfBack er blandt de første sundhedsapps, der er blevet anbefalet
+                af Lægemiddelstyrelsen gennem Nævnet for Sundhedsapps og er optaget på sundhed.dk.
             </p>
 
             <p>
@@ -205,32 +210,48 @@
 
             <a href="#" class="cta-btn">Læs vores RCT →</a>
 
+            <div class="result-sources">
+                <span>sundhed.dk</span>
+                <span>Lægemiddelstyrelsen</span>
+                <span>CE Medicinsk udstyr, klasse I</span>
+            </div>
+
+            <p class="result-disclaimer">
+                Effekt varierer fra person til person. SelfBack erstatter ikke lægefaglig vurdering eller behandling.
+            </p>
+
         </div>
 
     </section>
 
-  <!-- FOOTER -->
-	<footer class="footer">
-		<div class="footer-logo">
-			<img src="img/selfback-logo.svg" alt="SelfBack logo">
-		</div>
+    <!-- FOOTER -->
+    <footer class="footer">
 
-		<div class="footer-contact">
-			<h3>Kontakt</h3>
-			<p>Kontakt os via selfback.app</p>
-			<p>CVR: 41894334</p>
-		</div>
+        <div class="container footer-grid">
 
-		<div class="footer-information">
-			<h3>Praktisk information</h3>
-			<a href="https://selfback.app/privatlivspolitik">Privatlivspolitik</a>
-			<a href="https://selfback.app/legal/website-privacy">Cookies og tilgængelighed</a>
-		</div>
+            <div class="footer-logo">
+                <img src="filer/selfbacksymbol.png" alt="">
+                <span>SelfBack</span>
+            </div>
 
-		<div class="copyright">
-			<p>© 2027 SelfBack · Alle rettigheder forbeholdes</p>
-		</div>
-	</footer>
-<script src="js/behandlere.js" defer></script>
+            <div>
+                <h5>Kontakt</h5>
+                <p>Kontakt os via SelfBack.app</p>
+                <p>CVR: 41894334</p>
+            </div>
+
+            <div>
+                <h5>Praktisk information</h5>
+                <p>Privatlivspolitik</p>
+                <p>Cookies og tilgængelighed</p>
+            </div>
+
+            <p class="copyright">© 2027 SelfBack · Alle rettigheder forbeholdes</p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/behandlere.js"></script>
 </body>
 </html>
