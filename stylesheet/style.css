@@ -8,28 +8,35 @@
 body {
     background-color: #ffffff;
     color: #092D50;
+     font-family: "Inter", Arial, sans-serif;
 }
 
 
 /* NAVIGATION */
 .navbar{
     display: flex;
-    justify-content: space-between;
     align-items: center;
     padding: 20px;
     background-color: #EAF4FF;
 }
 
-.selfback-logo{
-    width: 180px;
-    height: 50px;
-    margin-left: 10px;
+.logo img {
+    width: 150px;
+    height: auto;
+    display: block;
 }
 
-.menu a{
+/* NAVIGATION */
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.navigation a {
     text-decoration: none;
     color: #092D50;
-    font-size: 24px;
+    font-size: 17px;
     font-weight: 600;
 }
 
@@ -38,12 +45,13 @@ body {
     gap: 40px;
 }
 
-.menu-button{
+/* HAMBURGERMENU */
+.menu-toggle {
     display: none;
     background: none;
     border: none;
-    color: #EAF4FF;
-    font-size: 26px;
+    color: #092D50;
+    font-size: 30px;
     cursor: pointer;
 }
 
@@ -83,7 +91,7 @@ body {
 
 .hero-text p{
     line-height: 1.6;
-    font-size: 24px;
+    font-size: 20px;
 }
 
 
@@ -349,7 +357,7 @@ body {
 
 
 .anbefalings-tekst h2{
-    font-size: 26px;
+    font-size: 24px;
     font-weight: 700;
 }
 
@@ -458,9 +466,7 @@ body {
 
 .copyright{
     text-align: center;
-    font-size: 12px;
-    color: #6C6A6A;
-    padding-bottom: 20px;
+    padding: 65px 20px;
 }
 
 @media (max-width: 768px){
@@ -505,6 +511,46 @@ body{
 .menu-button{
     display: block;
     font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.cta-button {
+    display: inline-flex;
+    gap: 15px;
+    padding: 14px 25px;
+    border-radius: 30px;
+    background: #3285E8;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.tagline {
+    margin-top: 22px;
+    font-size: 12px;
+}
+
+/* FOOTER */
+.footer {
+    background: #F9FAFA;
+    padding: 40px 5% 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-logo img {
+    width: 120px;
+}
+
+.footer a {
     color: #092D50;
     cursor: pointer;
     border: none;
@@ -514,20 +560,14 @@ body{
 
 }
 
-
-.menu.active{
-    display: flex;
+.footer-information a {
+    display: block;
 }
 
-
-
-.menu a{
-    display: block;
-    font-size: 26px;
-    padding: 15px;
-    width: 100%;
+.copyright {
+    grid-column: 1 / -1;
     text-align: center;
-
+    color: #888888;
 }
 
 
@@ -537,14 +577,93 @@ body{
     text-align: center;
 }
 
-.hero-text{
+}
+/* MOBILVERSION – INDEX */
+@media (max-width: 600px) {
+
+    /* HEADER OG NAVIGATION */
+    .header {
+        position: relative;
+        min-height: 65px;
+        padding: 10px 20px;
+    }
+
+    .logo img {
+        width: 145px;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        color: #092D50;
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #EAF4FF;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 10px 20px;
+        z-index: 1000;
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .navigation a {
+        padding: 15px 0;
+        font-size: 17px;
+    }
+
+   
+
+/* HERO – MOBIL */
+.hero {
+    display: flex;
+    flex-direction: row;
     width: 100%;
     background-image: none;
 
 }
 
-.hero-billede{
+.hero-text {
+    flex: 0 0 55%;
+    width: 55%;
+    padding: 18px 12px;
+    gap: 12px;
+    background-image: none;
+    background-color: #092D50;
+    color: #FFFFFF;
+    justify-content: center;
+}
+
+.hero-text h1 {
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.hero-billede {
+    flex: 0 0 45%;
+    width: 45%;
     margin-left: 0;
+}
+
+.hero-billede img {
+    display: block;
     width: 100%;
     padding: 40px;
     align-self: center;
@@ -610,6 +729,10 @@ body{
 }
 
 
+    /* GODKENDELSER */
+    .godkendelser-box {
+        margin: 30px 15px 45px;
+    }
 
 .anbefalings-indhold{
     flex-direction: column;
@@ -622,5 +745,82 @@ body{
     width: 160px;
 }
 
+    .anbefalings-indhold {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+    }
 
+    .bruger-billede {
+        width: 100%;
+        height: 220px;
+    }
+
+    .bruger-billede img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .anbefalings-tekst {
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .anbefalings-tekst h2 {
+        font-size: 22px;
+    }
+
+    .anbefalings-tekst p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .stjerner {
+        margin-top: 0;
+    }
+
+    /* CTA */
+    .cta {
+        padding: 45px 20px;
+    }
+
+    .cta h2 {
+        font-size: 25px;
+    }
+
+    .cta p {
+        font-size: 16px;
+    }
+
+    .cta-button {
+        justify-content: center;
+    }
+
+    /* POPUP */
+    .popup-indhold {
+        width: 90%;
+        padding: 25px 20px;
+    }
+
+    .popup-indhold h2 {
+        font-size: 25px;
+    }
+
+    /* FOOTER */
+    .footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 30px 20px;
+        gap: 20px;
+    }
+
+    .footer-logo img {
+        margin: 0 auto;
+    }
+
+    .copyright {
+        grid-column: 1;
+    }
 }

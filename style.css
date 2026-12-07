@@ -1,5 +1,5 @@
 
-/* GENERELT */
+/* GLOBAL RESET */
 * {
     margin: 0;
     padding: 0;
@@ -7,21 +7,12 @@
 }
 
 body {
-    font-family: "Inter", Arial, sans-serif;
+    background-color: #ffffff;
     color: #092D50;
-    background: #FFFFFF;
+    font-family: "Inter", Arial, sans-serif;
 }
 
-img {
-    max-width: 100%;
-    display: block;
-}
-
-h1, h2, h3 {
-    font-family: "Roboto", Arial, sans-serif;
-}
-
-/* HEADER */
+/* HEADER OG NAVIGATION */
 .header {
     background: #EAF4FF;
     min-height: 65px;
@@ -30,25 +21,24 @@ h1, h2, h3 {
     align-items: center;
     justify-content: space-between;
 }
+
 .logo img {
     width: 150px;
+    height: auto;
+    display: block;
 }
-.menu-toggle {
-    display: none;
-    background: none;
-    border: none;
-    font-size: 30px;
-    color: #092D50;
-    cursor: pointer;
-}
+
+/* NAVIGATION */
 .navigation {
     display: flex;
+    align-items: center;
     gap: 40px;
 }
 
 .navigation a {
-    color: #092D50;
     text-decoration: none;
+    color: #092D50;
+    font-family: "Inter", Arial, sans-serif;
     font-size: 17px;
     font-weight: 600;
 }
@@ -57,6 +47,21 @@ h1, h2, h3 {
 .navigation a.active {
     color: #3285E8;
 }
+
+/* CONTAINER */
+.container {
+    width: 100%;
+}
+/* HAMBURGERMENU */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #092D50;
+    font-size: 30px;
+    cursor: pointer;
+}
+
 
 /* HERO – BORGERSIDE */
 .hero {
@@ -72,13 +77,14 @@ h1, h2, h3 {
 }
 
 .hero h1 {
-    font-size: 32px;
+    font-size: 42px;
     margin-bottom: 12px;
 }
 
 .hero p {
     max-width: 600px;
     line-height: 1.5;
+    font-size: 20px;
 }
 
 .hero-video {

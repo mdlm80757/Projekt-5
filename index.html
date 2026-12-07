@@ -13,7 +13,6 @@
 
 
 
-
 <body>
 
 <nav class="navbar">
@@ -35,9 +34,14 @@
     <a href="faq.html">FAQ</a>  
     </div>
 
+    <nav class="navigation" id="navigation">
+        <a href="index.html">Om SelfBack</a>
+        <a href="borgere.html">Til borgere</a>
+        <a href="behandlere.html">Til behandlere</a>
+        <a href="faq.html">FAQ</a>
     </nav>
 
-
+</header>
 
 <div class="container">
 
@@ -54,10 +58,16 @@
 
 
 <div class="primary-button">
-    <button id="komigang-btn" class="komigang-btn">Kom i gang</button>
-    <button class="laesmere-btn">Læs mere</button>
-</div>
 
+    <button id="komigang-btn" class="komigang-btn">
+        Kom i gang
+    </button>
+
+    <button class="laesmere-btn" onclick="window.open('https://selfback.app', '_blank')">
+        Læs mere
+    </button>
+
+</div>
 </div>
 
 
@@ -153,62 +163,51 @@
 </div>
 </section>
 
+<!-- CTA SECTION -->
+	<section class="cta">
+		<h2>Klar til at tage hånd om dine rygsmerter?</h2>
+		<p>
+			Du behøver ikke tage det første skridt alene.<br>
+			Tal med din læge om SelfBack.
+		</p>
 
+		<a href="https://selfback.app/find-klinik" class="cta-button">
+			Spørg din læge
+			<span>&#8594;</span>
+		</a>
 
-<section class="komigang">
-
-    <div class="komigang-indhold">
-
-        <h2>Klar til at tage hånd om <span class="ny-linje"> dine rygsmerter?</span></h2>
-        <p>Du behøver ikke tage det første skridt alene.
-           <span class="ny-linje">Tal med din læge om SelfBack.</span> </p>
-
-        <button>Spørg din læge →</button>
-
-        <p class="slogan">Små skridt. Mere bevægelse. Din hverdag</p>
-
-    </div>
-
-</section>
-
-
-
-
-
+		<p class="tagline">
+			Små skridt. Mere bevægelse. Din hverdag.
+		</p>
+	</section>
 
 </div>
 
+<!-- FOOTER -->
+	<footer class="footer">
+		<div class="footer-logo">
+			<img src="img/selfback-logo.svg" alt="SelfBack logo">
+		</div>
 
+		<div class="footer-contact">
+			<h3>Kontakt</h3>
+			<p>Kontakt os via selfback.app</p>
+			<p>CVR: 41894334</p>
+		</div>
 
+		<div class="footer-information">
+			<h3>Praktisk information</h3>
+			<a href="https://selfback.app/privatlivspolitik">Privatlivspolitik</a>
+			<a href="https://selfback.app/legal/website-privacy">Cookies og tilgængelighed</a>
+		</div>
 
-<footer class="footer">
+		<div class="copyright">
+			<p>© 2027 SelfBack · Alle rettigheder forbeholdes</p>
+		</div>
+	</footer>
 
-<div class="footer-logo">
-
-<img src="img/selfback-logo.svg" alt="selfback-logo">
-</div>
-
-<div class="kontakt-indhold">
-    <h4>Kontakt</h4>
-    <p>Kontakt os via SelfBack.app</p>
-    <p>CVR: 41894334</p>
-</div>
-
-
-
-<div class="information-indhold">
-    <h4>Praktisk information</h4>
-    <a href="#">Privatlivspolitik</a>
-    <a href="#">Cookies og tilgængelighed</a>
-</div>
-
-
-</footer>
-
-<div class="copyright">
-<p>@ 2027 SelfBack · Alle rettigheder forbeholdes</p>
-</div>
-
+</body>
+</html>
 
 
 <div id="popup" class="popup">
@@ -245,8 +244,5 @@
 </div>
 
 
-
-
-    
 </body>
 </html>
