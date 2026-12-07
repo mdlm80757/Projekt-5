@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="da">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,7 +23,7 @@
                 <span></span>
             </button>
 
-            <nav aria-label="Hovednavigation">
+            <nav>
                 <ul class="nav-links">
                     <li><a href="index.html">Om SelfBack</a></li>
                     <li><a href="borgere.html">Til borgere</a></li>
@@ -41,7 +42,7 @@
             <h1>En digital støtte til dine patienter</h1>
         </div>
 
-        <img src="filer/Omsorgsfuld digital sundhedsrådgivning.png" alt="Sundhedsprofessionel viser en digital sundhedsløsning til en ældre borger">
+        <img src="filer/herobillede.png" alt="Sundhedsprofessionel viser en digital sundhedsløsning til en ældre borger">
     </section>
 
     <!-- ICON BOXES -->
@@ -119,25 +120,13 @@
 
             <h2>Fordele i lægepraksis</h2>
 
-            <div class="benefit">
-                <img src="filer/flueben.png" alt="">
-                Dokumenteret digital løsning til håndtering af rygsmerter
-            </div>
+            <div class="benefit"><img src="filer/flueben.png" alt="">Dokumenteret digital løsning til håndtering af rygsmerter</div>
 
-            <div class="benefit">
-                <img src="filer/flueben.png" alt="">
-                Nem at henvise til og introducere under konsultationen
-            </div>
+            <div class="benefit"><img src="filer/flueben.png" alt="">Nem at henvise til og introducere under konsultationen</div>
 
-            <div class="benefit">
-                <img src="filer/flueben.png" alt="">
-                Hurtig opstart via aktiveringslink
-            </div>
+            <div class="benefit"><img src="filer/flueben.png" alt="">Hurtig opstart via aktiveringslink</div>
 
-            <div class="benefit">
-                <img src="filer/flueben.png" alt="">
-                Understøtter patientens egenhåndtering
-            </div>
+            <div class="benefit"><img src="filer/flueben.png" alt="">Understøtter patientens egenhåndtering</div>
 
         </div>
     </section>
@@ -251,14 +240,6 @@
 
     </footer>
 
-    <script>
-        const menuBtn = document.querySelector('.menu-toggle');
-        const nav = document.querySelector('.nav-links');
-
-        menuBtn.addEventListener('click', () => {
-            const isOpen = nav.classList.toggle('active');
-            menuBtn.setAttribute('aria-expanded', isOpen);
-        });
-    </script>
+    <script src="js/behandlere.js"></script>
 </body>
 </html>
