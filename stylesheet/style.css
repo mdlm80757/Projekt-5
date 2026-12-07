@@ -9,58 +9,63 @@
 body {
     background-color: #ffffff;
     color: #092D50;
+     font-family: "Inter", Arial, sans-serif;
 }
 
 
-
-
-
-.navbar{
+/* HEADER OG NAVIGATION */
+.header {
+    background: #EAF4FF;
+    min-height: 65px;
+    padding: 10px 4%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 20px;
-    background-color: #EAF4FF;
-    
-    
+    justify-content: space-between;
 }
 
-.selfback-logo{
-    width: 180px;
-    height: 50px;
-    margin-left: 10px;
+.logo img {
+    width: 150px;
+    height: auto;
+    display: block;
 }
 
-.menu a{
+/* NAVIGATION */
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.navigation a {
     text-decoration: none;
     color: #092D50;
-    font-size: 24px;
+    font-size: 17px;
     font-weight: 600;
-    
 }
 
-.menu{
-    display: flex;
-    gap: 40px;
-
+.navigation a:hover,
+.navigation a.active {
+    color: #3285E8;
 }
 
-.menu-button{
+/* HAMBURGERMENU */
+.menu-toggle {
     display: none;
     background: none;
     border: none;
-    color: #EAF4FF;
-    font-size: 26px;
+    color: #092D50;
+    font-size: 30px;
     cursor: pointer;
-
 }
 
-
-.container{
+/* CONTAINER */
+.container {
     width: 100%;
 }
 
-
+h1, h2, h3 {
+    font-family: "Roboto", Arial, sans-serif;
+} 
 
 .hero{
     display: flex;
@@ -93,7 +98,7 @@ body {
 
 .hero-text p{
     line-height: 1.6;
-    font-size: 24px;
+    font-size: 20px;
 }
 
 
@@ -374,7 +379,7 @@ body {
 
 
 .anbefalings-tekst h2{
-    font-size: 26px;
+    font-size: 24px;
     font-weight: 700;
 }
 
@@ -401,101 +406,71 @@ body {
     
 }
 
-
-.komigang{
-   background-color: #092D50;
-   color: #ffffff;
-   text-align: center;
-   padding: 50px;
-   
-
-}
-
-
-.komigang-indhold{   
- margin: 0 auto;
- display: flex;
- flex-direction: column;
- align-items: center;
- gap: 25px;
-}
-
-.komigang-indhold h2{
-    font-size: 42px;
-}
-
-.komigang-indhold p{
-    font-size: 22px;
-    line-height: 1.6;
-}
-
-.komigang button{
-    width: 160px;
-    height: 40px;
-    border-radius: 10px;
-    border:#2F80ED;
-    background-color:#2F80ED;
-    color: #ffffff;
-    font-weight: 600;
-    cursor: pointer;
-    font-size: 16px;
-}
-
-.komigang .slogan{
-    font-size: 16px;
-    color:  #d1d1d1;
-}
-
-
-.footer{
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    box-sizing: border-box;
-    background-color: #ffffff;
-    padding: 60px;
-}
-
-
-.footer-logo img{
-    width: 180px;
-    height: 50px;
-    margin-left: -25px;
-    margin-top: 30px;
-}
-
-
-.kontakt-indhold, 
-.information-indhold{
-    display: flex;
-    flex-direction: column;
-    margin-right: 200px;
-    gap: 15px;
-}
-
-
-.kontakt-indhold h4, 
-.information-indhold h4{
-    font-size: 16px;
-    font-weight: 700;
-
-}
-
-
-.kontakt-indhold p, 
-.information-indhold p{
-    font-size: 16px;
-}
-
-
-
-
-.copyright{
+/* CTA – index-side */
+.cta {
+    background: #092D50;
+    color: #FFFFFF;
     text-align: center;
-    font-size: 12px;
-    color: #6C6A6A;
-    padding-bottom: 20px;
+    padding: 65px 20px;
 }
+
+.cta h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.cta-button {
+    display: inline-flex;
+    gap: 15px;
+    padding: 14px 25px;
+    border-radius: 30px;
+    background: #3285E8;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.tagline {
+    margin-top: 22px;
+    font-size: 12px;
+}
+
+/* FOOTER */
+.footer {
+    background: #F9FAFA;
+    padding: 40px 5% 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-logo img {
+    width: 120px;
+}
+
+.footer a {
+    color: #092D50;
+    text-decoration: none;
+}
+
+.footer-information a {
+    display: block;
+}
+
+.copyright {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #888888;
+}
+
+
 
 @media (max-width: 768px){
    
@@ -583,17 +558,6 @@ body {
 .primary-button{
     flex-direction: column;
 }
-
-
-
-
-
-
-
-
-
-
-
 
 
 }

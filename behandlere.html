@@ -6,24 +6,26 @@
 </head>
 <body>
 
-    <!-- NAVIGATION -->
-    <header class="navbar">
-        <div class="container nav-wrapper">
-            <div class="logo">
-                <img src="filer/selfbacksymbol.png" alt="SelfBack symbol">
-                SelfBack
-            </div>
+ <!-- HEADER / NAVIGATION -->
+	
+<header class="header">
 
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html">Om SelfBack</a></li>
-                    <li><a href="borgere.html">Til borgere</a></li>
-                    <li><a href="behandlere.html" aria-current="page">Til behandlere</a></li>
-                    <li><a href="faq.html">FAQ</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <a href="index.html" class="logo">
+        <img src="img/selfback-logo.svg" alt="SelfBack logo">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"> 
+        ☰
+    </button>
+
+    <nav class="navigation" id="navigation">
+        <a href="index.html">Om SelfBack</a>
+        <a href="borgere.html">Til borgere</a>
+        <a href="behandlere.html">Til behandlere</a>
+        <a href="faq.html">FAQ</a>
+    </nav>
+
+</header>
 
     <!-- HERO -->
     <section class="hero">
@@ -122,31 +124,31 @@
         </div>
     </section>
 
-    <!-- EVIDENS -->
-    <section class="evidence">
+<!-- EVIDENS -->
+<section class="evidence">
 
-        <div class="container evidence-grid">
+    <h2>Evidensbaseret</h2>
 
-            <div class="evidence-content">
+    <div class="container evidence-grid">
 
-                <h2>Evidensbaseret</h2>
+        <div class="evidence-content">
 
-                <p>
-                    SelfBack tilbyder evidensbaseret egenmestring af høj kvalitet.
-                    Det sikrer at indholdet stemmer overens med de seneste
-                    kliniske retningslinjer og forskning.
-                </p>
+            <p>
+                SelfBack tilbyder evidensbaseret egenmestring af høj kvalitet.
+                Det sikrer at indholdet stemmer overens med de seneste
+                kliniske retningslinjer og forskning.
+            </p>
 
-                <a href="#" class="btn-outline">Læs mere</a>
-
-            </div>
-
-            <div class="evidence-image">
-                <img src="filer/appbillede.png" alt="SelfBack app">
-            </div>
+            <a href="https://selfback.app/publikationer" class="btn-outline">Læs mere</a>
 
         </div>
-    </section>
+
+        <div class="evidence-image">
+            <img src="filer/appbillede.png" alt="SelfBack app">
+        </div>
+
+    </div>
+</section>
 
     <!-- ANBEFALING -->
     <section class="recommendation">
@@ -169,7 +171,7 @@
                 for at orientere sig om appen på et officielt grundlag.
             </p>
 
-            <a href="#" class="btn-outline">Læs mere</a>
+            <a href="https://www.sundhed.dk/borger/sygdom-og-behandling/om-sundhedsvaesenet/anbefalede-sundhedsapps/selfback/" class="btn-outline">Læs mere</a>
 
         </div>
 
@@ -207,29 +209,28 @@
 
     </section>
 
-    <!-- FOOTER -->
-    <footer class="footer">
+  <!-- FOOTER -->
+	<footer class="footer">
+		<div class="footer-logo">
+			<img src="img/selfback-logo.svg" alt="SelfBack logo">
+		</div>
 
-        <div class="container footer-grid">
+		<div class="footer-contact">
+			<h3>Kontakt</h3>
+			<p>Kontakt os via selfback.app</p>
+			<p>CVR: 41894334</p>
+		</div>
 
-            <div>
-                <h4>SelfBack</h4>
-            </div>
+		<div class="footer-information">
+			<h3>Praktisk information</h3>
+			<a href="https://selfback.app/privatlivspolitik">Privatlivspolitik</a>
+			<a href="https://selfback.app/legal/website-privacy">Cookies og tilgængelighed</a>
+		</div>
 
-            <div>
-                <h5>Kontakt</h5>
-                <p>Kontakt os via SelfBack.app</p>
-            </div>
-
-            <div>
-                <h5>Praktisk information</h5>
-                <p>Privatlivspolitik</p>
-                <p>Cookies og brugervilkår</p>
-            </div>
-
-        </div>
-
-    </footer>
+		<div class="copyright">
+			<p>© 2027 SelfBack · Alle rettigheder forbeholdes</p>
+		</div>
+	</footer>
 
 </body>
 </html>
