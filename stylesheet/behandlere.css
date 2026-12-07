@@ -49,7 +49,6 @@ body{
 .nav-links a {
     text-decoration: none;
     color: #092D50;
-    font-family: "Inter", Arial, sans-serif;
     font-size: 17px;
     font-weight: 600;
 }
@@ -208,13 +207,10 @@ body{
 
 .doctor-section {
     position: relative;
-    display: block;
-    width: 100%;
     overflow: hidden;
 }
 
 .doctor-section img {
-    position: relative;
     display: block;
     width: 100%;
     height: auto;
@@ -277,8 +273,6 @@ body{
 
 .evidence {
     padding: 15px 40px;
-    width: 100%;
-    margin: 0 auto;
 }
 
 .evidence h2 {
@@ -315,7 +309,6 @@ body{
     width: 100%;
     max-width: 380px;
     height: auto;
-    object-fit: contain;
 }
 
 /* KNAPPER */
@@ -358,8 +351,6 @@ body{
     margin:auto;
     border-radius:16px;
     background:#092D50;
-    color:white;
-    font-size:30px;
     display:flex;
     justify-content:center;
     align-items:center;
@@ -368,8 +359,6 @@ body{
 .recommendation-icon img{
     width:auto;
     height:48px;
-    max-width:48px;
-    object-fit:contain;
 }
 
 /* RESULTS */
@@ -446,15 +435,6 @@ body{
     height:40px;
 }
 
-.footer a {
-    color: #092D50;
-    text-decoration: none;
-}
-
-.footer-information a {
-    display: block;
-}
-
 .copyright {
     grid-column: 1 / -1;
     text-align: center;
@@ -468,50 +448,13 @@ body{
 
     /* HEADER OG NAVIGATION */
     .header {
-        position: relative;
         padding: 10px 20px;
-    }
-
-    /* HERO */
-    .hero img {
-        height: 350px;
-    }
-
-    .hero-overlay {
-        left: 15px;
-        right: 15px;
-        top: 20px;
-        max-width: none;
-        padding: 18px;
-    }
-
-    .hero h1 {
-        font-size: 27px;
-    }
-
-    /* CERTIFICATIONS */
-    .certifications {
-        padding: 35px 20px;
     }
 
     .cert-grid {
         flex-direction: column;
         align-items: center;
         gap: 20px;
-    }
-
-    .cert-card {
-        width: 100%;
-        max-width: 280px;
-    }
-
-    /* STEPS */
-    .steps {
-        padding: 30px 15px 50px;
-    }
-
-    .steps h2 {
-        font-size: 24px;
     }
 
     .step-item {
@@ -526,53 +469,9 @@ body{
         font-size: 14px;
     }
 
-    /* DOCTOR SECTION */
-    .doctor-section {
-        height: auto;
-    }
-
-    .text-box {
-        top: 15px;
-        left: 0;
-        width: 55%;
-        height: auto;
-        padding: 10px 12px;
-    }
-
-    .doctor-section img {
-        height: auto;
-    }
-
-    .text-box h2 {
-        font-size: 24px;
-        margin: 10px 0;
-    }
-
-    .text-box p {
-        font-size: 16px;
-    }
-
-    /* BENEFITS */
-    .benefits {
-        padding: 40px 15px;
-    }
-
-    .benefits h2 {
-        font-size: 24px;
-    }
-
     .benefit {
         padding: 15px;
         font-size: 14px;
-    }
-
-    /* EVIDENCE */
-    .evidence {
-        padding: 35px 15px;
-    }
-
-    .evidence h2 {
-        font-size: 25px;
     }
 
     .evidence-grid {
@@ -580,44 +479,15 @@ body{
         gap: 20px;
     }
 
-    .evidence-content {
-        padding: 5px;
-    }
-
     .evidence-content p {
         font-size: 15px;
     }
 
-    .evidence-image img {
-        max-width: 280px;
-    }
-
-    /* RECOMMENDATION */
-    .recommendation {
-        padding: 45px 15px;
-    }
-
-    .recommendation h2 {
-        font-size: 24px;
-    }
-
-    /* RESULTS */
-    .results {
-        padding: 50px 15px;
-    }
-
     .results h2 {
-        font-size: 24px;
         margin-bottom: 35px;
     }
 
-    .result-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
-
     .result-grid h3 {
-        font-size: 42px;
         margin-bottom: 10px;
     }
 
@@ -637,7 +507,6 @@ body{
         font-size:11px;
     }
 
-    /* FOOTER */
     .footer {
         text-align: center;
         padding: 30px 20px;
@@ -652,9 +521,6 @@ body{
         justify-content:center;
     }
 
-    .copyright {
-        grid-column: 1;
-    }
 }
 
 .footer-grid{
@@ -726,10 +592,6 @@ body{
 
     .footer-grid{
         grid-template-columns:1fr;
-    }
-
-    .evidence-image{
-        justify-content:center;
     }
 
     .result-grid{
@@ -807,22 +669,11 @@ body{
         gap:12px;
     }
 
-    .doctor-section{
-        display:block;
-        height:auto;
-    }
-
     .text-box{
         position:absolute;
         top:10px;
-        left:0;
         width:55%;
-        height:auto;
         padding:8px 10px;
-    }
-
-    .doctor-section img{
-        height:auto;
     }
 
     .evidence-content{
@@ -893,7 +744,6 @@ body{
         display:flex;
         flex-direction:column;
         align-items:center;
-        gap:0;
         max-width:426px;
     }
 
@@ -971,7 +821,6 @@ body{
 
     .recommendation-icon img{
         height:40px;
-        max-width:40px;
     }
 
     .recommendation-icon::after{
@@ -1048,27 +897,18 @@ body{
     }
 
     .result-sources{
-        display:grid;
-        grid-template-columns:repeat(3,1fr);
-        gap:12px;
-        margin-top:30px;
-        text-align:center;
         font-size:9px;
     }
 
     .result-disclaimer{
-        margin-top:12px;
-        text-align:center;
         font-size:8px;
     }
 
     .footer{
-        display:block;
         padding:28px 20px 16px;
     }
 
     .footer-grid{
-        display:grid;
         width:100%;
         max-width:700px;
         margin:0 auto;
@@ -1078,16 +918,12 @@ body{
     }
 
     .footer-logo{
-        display:flex;
-        align-items:center;
         justify-content:center;
         gap:5px;
         font-size:14px;
-        font-weight:bold;
     }
 
     .footer-logo img{
-        width:auto;
         height:36px;
     }
 
