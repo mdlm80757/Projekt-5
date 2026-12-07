@@ -52,6 +52,25 @@ body{
 .container {
     width: 100%;
 }
+
+.menu-toggle{
+    display:none;
+    width:44px;
+    height:44px;
+    border:0;
+    background:transparent;
+    cursor:pointer;
+}
+
+.menu-toggle span{
+    display:block;
+    width:26px;
+    height:3px;
+    margin:5px auto;
+    border-radius:3px;
+    background:#092D50;
+}
+
 /* HERO */
 
 .hero{
@@ -626,5 +645,179 @@ body{
 
     .copyright {
         grid-column: 1;
+    }
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:40px;
+}
+
+@media (max-width:900px){
+    .container{
+        width:min(90%, 700px);
+    }
+
+    .nav-wrapper{
+        position:relative;
+    }
+
+    .menu-toggle{
+        display:block;
+        margin-left:auto;
+    }
+
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:calc(100% + 22px);
+        left:-5%;
+        width:110%;
+        padding:20px 5%;
+        background:#EAF4FF;
+        flex-direction:column;
+        gap:18px;
+        z-index:20;
+        box-shadow:0 12px 20px rgba(9,45,80,0.12);
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .hero img{
+        height:430px;
+    }
+
+    .hero-overlay{
+        left:30px;
+        top:30px;
+        max-width:min(480px, calc(100% - 60px));
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .cert-grid{
+        flex-wrap:wrap;
+        gap:24px;
+    }
+
+    .evidence-grid,
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .evidence-image{
+        justify-content:center;
+    }
+
+    .result-grid{
+        grid-template-columns:1fr;
+        gap:50px;
+    }
+}
+
+@media (max-width:600px){
+    .logo{
+        font-size:24px;
+    }
+
+    .logo img{
+        height:34px;
+    }
+
+    .hero img{
+        height:520px;
+        object-position:62% center;
+    }
+
+    .hero-overlay{
+        left:20px;
+        right:20px;
+        top:auto;
+        bottom:20px;
+        max-width:none;
+        padding:18px;
+    }
+
+    .hero h1{
+        font-size:32px;
+        margin-top:18px;
+    }
+
+    .certifications,
+    .benefits,
+    .evidence,
+    .recommendation,
+    .results{
+        padding:60px 0;
+    }
+
+    .cert-card{
+        width:100%;
+        max-width:280px;
+    }
+
+    .steps{
+        padding:40px 0 70px;
+    }
+
+    .steps h2,
+    .evidence h2,
+    .text-box h2{
+        font-size:30px;
+    }
+
+    .step-item,
+    .benefit,
+    .guide-btn{
+        align-items:flex-start;
+    }
+
+    .guide-btn{
+        gap:12px;
+    }
+
+    .doctor-section{
+        display:flex;
+        flex-direction:column;
+    }
+
+    .text-box{
+        position:static;
+        width:100%;
+        order:2;
+        padding:30px 20px;
+    }
+
+    .doctor-section img{
+        height:360px;
+        order:1;
+    }
+
+    .evidence-content{
+        padding:0;
+    }
+
+    .evidence-image img{
+        max-width:320px;
+    }
+
+    .recommendation h2,
+    .results h2,
+    .benefits h2{
+        font-size:28px;
+    }
+
+    .result-grid h3{
+        font-size:56px;
+    }
+
+    .footer-grid{
+        text-align:center;
+        gap:30px;
     }
 }
