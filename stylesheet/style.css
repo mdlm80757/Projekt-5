@@ -5,24 +5,19 @@
 
 }
 
-
 body {
     background-color: #ffffff;
     color: #092D50;
 }
 
 
-
-
-
+/* NAVIGATION */
 .navbar{
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px;
     background-color: #EAF4FF;
-    
-    
 }
 
 .selfback-logo{
@@ -36,13 +31,11 @@ body {
     color: #092D50;
     font-size: 24px;
     font-weight: 600;
-    
 }
 
 .menu{
     display: flex;
     gap: 40px;
-
 }
 
 .menu-button{
@@ -52,14 +45,13 @@ body {
     color: #EAF4FF;
     font-size: 26px;
     cursor: pointer;
-
 }
 
-
+/* HERO- SEKTION */
 .container{
     width: 100%;
+    margin: 0 auto;
 }
-
 
 
 .hero{
@@ -79,7 +71,6 @@ body {
     padding: 25px;
     padding-bottom: 45px;
     z-index: 2;
-   
 }
 
 
@@ -87,7 +78,6 @@ body {
 .hero-text h1{
     font-weight: 700;
     font-size: 42px;
-   
 }
 
 
@@ -103,24 +93,21 @@ body {
 
 
 .hero-billede{
-    margin-left: -54px;
-    
+    margin-left: -54px; 
 }
 
 .hero-billede img{
     width: 100%;
     height: 100%;
     object-fit: cover;
-
-
 }
 
 
+/* CALL TO ACTION-KNAPPER */
 .primary-button{
     display: flex;
     gap: 40px;
     margin-top: 10px;
- 
 }
 
 .komigang-btn{
@@ -144,12 +131,11 @@ body {
     color: #092D50;
     font-weight: 600;
     cursor: pointer;
-    font-size: 16px;
-
-    
+    font-size: 16px;    
 }
 
 
+/* POPUP */
 .popup{
     display: none;
     position: fixed;
@@ -162,7 +148,6 @@ body {
     background-color: #ffffff;
     z-index: 20;
     box-sizing: border-box;
-    
 }
 
 
@@ -177,7 +162,6 @@ body {
     border-radius: 20px;
     text-align: center;
     box-sizing: border-box;
-
 }
 
 
@@ -188,14 +172,12 @@ body {
     font-size: 30px;
     cursor: pointer;
     color: #092D50;
-
 }
 
 
 .mobil-mockup{
     width: 80px;
     margin-bottom: 12px;
-   
 }
 
 
@@ -248,9 +230,10 @@ body {
     margin-top: 25px;
     font-size: 14px;
     color: #d1d1d1;
-
 }
 
+
+/* GODKENDELSER */
 .godkendelser-box{
     display: flex;
     justify-content: center;
@@ -259,16 +242,17 @@ body {
 }
 
 .godkendelser-box img{
-    width: 75%;
+    max-width: 75%;
+   
 }
 
 
-
+/* SÅDAN VIRKER SELFBACK */
 .saadan-virker-selfback{
     text-align: center;
     padding-bottom: 60px;
- 
 }
+
 .saadan-virker-selfback h2{
     font-size: 32px;
     padding-bottom: 50px;
@@ -277,7 +261,7 @@ body {
 .steps{
     display: flex;
     justify-content: center;
-    gap: 28px;
+    gap: 30px;
 }
 
 .step1,
@@ -295,18 +279,16 @@ body {
 
 
 .cirkel{
-    width: 160px;
-    height: 160px;
-    background-color: #EAF4FF;
-    border-radius: 90px;
     display: flex;
     justify-content: center;
     align-items: center;
+    width: 150px;
+    height: 150px;
+    background-color: #EAF4FF;
+    border-radius: 90px;
     margin:0 auto 15px;
-
-
-
 }
+
 .step1 h3,
 .step2 h3,
 .step3 h3{
@@ -320,33 +302,29 @@ body {
     font-size: 15px;
 }
 
-
 .pil img{
     width: 70px;
 }
 
 .pil{
     margin-top: 65px;
-
-  
 }
 
 
+/* BRUGEROPLEVELSE */
 .brugeroplevelse{
     display: flex;
     justify-content: center;
     padding-bottom: 60px;
 }
 
-
 .anbefalings-indhold{
     display: flex;
-    border-radius: 20px;
-    width: 1100px;
-    max-width: 74%;
+    border-radius: 30px;
+    width: 940px;
+    max-width: 100%;
     background-color: #EAF4FF;
     overflow: hidden;
-
 }
 
 .bruger-billede{
@@ -358,18 +336,15 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
-
-   
-
 }
 
+/* ANBEFALINGS- SEKTION */
 .anbefalings-tekst{
     display: flex;
     flex-direction: column;
     gap: 8px;
     width: 100%;
     padding: 15px;
-   
 }
 
 
@@ -391,14 +366,11 @@ body {
     font-weight: 600;
     color: #000000;
     opacity: 41%;
-
 }
 
 .stjerner{
     width: 105px;
     margin-top: -40px;
-
-    
 }
 
 
@@ -407,8 +379,6 @@ body {
    color: #ffffff;
    text-align: center;
    padding: 50px;
-   
-
 }
 
 
@@ -446,21 +416,19 @@ body {
     color:  #d1d1d1;
 }
 
-
+/* FOOTER */
 .footer{
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     box-sizing: border-box;
     background-color: #ffffff;
-    padding: 60px;
+    padding: 50px;
 }
 
 
 .footer-logo img{
     width: 180px;
     height: 50px;
-    margin-left: -25px;
     margin-top: 30px;
 }
 
@@ -469,7 +437,6 @@ body {
 .information-indhold{
     display: flex;
     flex-direction: column;
-    margin-right: 200px;
     gap: 15px;
 }
 
@@ -478,7 +445,6 @@ body {
 .information-indhold h4{
     font-size: 16px;
     font-weight: 700;
-
 }
 
 
@@ -499,18 +465,26 @@ body {
 
 @media (max-width: 768px){
    
+body{
+    width: 768px;
+}
+
+
+.container{
+    width: 100%;
+}
     .navbar{
     position: relative;
     flex-direction: row;
     justify-content: space-between;
-    width: 100%;
+    max-width: 100%;
     padding: 20px;
     box-sizing: border-box;
    }
 
-   .selfback-logo{
-    width: 150px;
-    height: auto;
+   .selfback-logo img{
+    width: 160px;
+    padding: 10px;
    }
 
 
@@ -523,6 +497,7 @@ body {
     background-color: #EAF4FF;
     flex-direction: column;
     z-index: 100;
+
   
 
 }
@@ -535,6 +510,7 @@ body {
     border: none;
     background: none;
     cursor: pointer;
+    padding: 10px;
 
 }
 
@@ -557,43 +533,94 @@ body {
 
 .hero{
     flex-direction: column-reverse;
+    background-color: #092D50;
+    text-align: center;
 }
 
 .hero-text{
     width: 100%;
+    background-image: none;
 
 }
 
 .hero-billede{
     margin-left: 0;
     width: 100%;
+    padding: 40px;
+    align-self: center;
 }
 
+.ny-linje{
+    display: inline;
+}
 
 .hero-billede img{
     width: 100%;
-    border-radius: 20px;
+    border-radius: 30px;
+}
+
+.hero-text h1{
+    font-size: 40px;
+    margin-top: -20px;
+    text-align: center;
 
 }
 
 .hero-text p{
-    font-size: 18px;
+    font-size: 24px;
+    text-align: center;
+    
 }
 
 .primary-button{
     flex-direction: column;
+    padding: 20px;
+}
+
+ 
+.komigang-btn{
+    width: 100%;
+    height: 55px;
+    font-size: 20px;
+}
+
+
+.laesmere-btn{
+    width: 100%;
+    height: 55px;
+    font-size: 20px;
+
+}
+
+
+.saadan-virker-selfback h2{
+    text-align: center;
+    padding: 40px;
+}
+
+
+.steps{
+    flex-direction: column;
+    align-items: center;  
+}
+
+
+.pil{
+    display: none;
 }
 
 
 
+.anbefalings-indhold{
+    flex-direction: column;
+    width: 90%;
+    background-color: #EAF4FF;
+    padding: 0;
+}
 
-
-
-
-
-
-
-
+.footer-logo img{
+    width: 160px;
+}
 
 
 }
