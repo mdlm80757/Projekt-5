@@ -472,92 +472,243 @@ h1, h2, h3 {
 
 
 
-@media (max-width: 768px){
+/* MOBILVERSION – INDEX */
+@media (max-width: 600px) {
+
+    /* HEADER OG NAVIGATION */
+    .header {
+        position: relative;
+        min-height: 65px;
+        padding: 10px 20px;
+    }
+
+    .logo img {
+        width: 145px;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        color: #092D50;
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #EAF4FF;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 10px 20px;
+        z-index: 1000;
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .navigation a {
+        padding: 15px 0;
+        font-size: 17px;
+    }
+
    
-    .navbar{
-    position: relative;
-    flex-direction: row;
-    justify-content: space-between;
-    width: 100%;
-    padding: 20px;
-    box-sizing: border-box;
-   }
 
-   .selfback-logo{
-    width: 150px;
-    height: auto;
-   }
-
-
-.menu{
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    background-color: #EAF4FF;
-    flex-direction: column;
-    z-index: 100;
-  
-
-}
-
-.menu-button{
-    display: block;
-    font-size: 30px;
-    color: #092D50;
-    cursor: pointer;
-    border: none;
-    background: none;
-    cursor: pointer;
-
-}
-
-
-.menu.active{
+/* HERO – MOBIL */
+.hero {
     display: flex;
-}
-
-
-
-.menu a{
-    display: block;
-    font-size: 26px;
-    padding: 15px;
+    flex-direction: row;
     width: 100%;
-    text-align: center;
-
+    height: 310px;
+    overflow: hidden;
 }
 
-
-.hero{
-    flex-direction: column-reverse;
+.hero-text {
+    flex: 0 0 55%;
+    width: 55%;
+    padding: 18px 12px;
+    gap: 12px;
+    background-image: none;
+    background-color: #092D50;
+    color: #FFFFFF;
+    justify-content: center;
 }
 
-.hero-text{
-    width: 100%;
-
+.hero-text h1 {
+    font-size: 20px;
+    line-height: 1.2;
 }
 
-.hero-billede{
+.hero-text p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.hero-billede {
+    flex: 0 0 45%;
+    width: 45%;
     margin-left: 0;
+}
+
+.hero-billede img {
+    display: block;
     width: 100%;
+    height: 310px;
+    object-fit: cover;
 }
 
-
-.hero-billede img{
-    width: 100%;
-    border-radius: 20px;
-
-}
-
-.hero-text p{
-    font-size: 18px;
-}
-
-.primary-button{
+/* KNAPPER */
+.primary-button {
+    display: flex;
     flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.komigang-btn,
+.laesmere-btn {
+    width: 125px;
+    height: 36px;
+    font-size: 12px;
 }
 
 
+    /* GODKENDELSER */
+    .godkendelser-box {
+        margin: 30px 15px 45px;
+    }
+
+    .godkendelser-box img {
+        width: 100%;
+    }
+
+    /* SÅDAN VIRKER SELFBACK */
+    .saadan-virker-selfback {
+        padding: 0 20px 45px;
+    }
+
+    .saadan-virker-selfback h2 {
+        font-size: 25px;
+        padding-bottom: 30px;
+    }
+
+    .steps {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .step1,
+    .step2,
+    .step3 {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .cirkel {
+        width: 130px;
+        height: 130px;
+    }
+
+    .step1 h3,
+    .step2 h3,
+    .step3 h3 {
+        font-size: 21px;
+    }
+
+    .pil {
+        display: none;
+    }
+
+    /* BRUGEROPLEVELSE */
+    .brugeroplevelse {
+        padding: 0 15px 40px;
+    }
+
+    .anbefalings-indhold {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .bruger-billede {
+        width: 100%;
+        height: 220px;
+    }
+
+    .bruger-billede img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .anbefalings-tekst {
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .anbefalings-tekst h2 {
+        font-size: 22px;
+    }
+
+    .anbefalings-tekst p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .stjerner {
+        margin-top: 0;
+    }
+
+    /* CTA */
+    .cta {
+        padding: 45px 20px;
+    }
+
+    .cta h2 {
+        font-size: 25px;
+    }
+
+    .cta p {
+        font-size: 16px;
+    }
+
+    .cta-button {
+        justify-content: center;
+    }
+
+    /* POPUP */
+    .popup-indhold {
+        width: 90%;
+        padding: 25px 20px;
+    }
+
+    .popup-indhold h2 {
+        font-size: 25px;
+    }
+
+    /* FOOTER */
+    .footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 30px 20px;
+        gap: 20px;
+    }
+
+    .footer-logo img {
+        margin: 0 auto;
+    }
+
+    .copyright {
+        grid-column: 1;
+    }
 }

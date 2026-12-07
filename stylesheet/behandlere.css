@@ -411,3 +411,220 @@ body{
 }
 
 
+
+/* MOBILVERSION */
+@media (max-width: 600px) {
+
+    /* HEADER OG NAVIGATION */
+    .header {
+        position: relative;
+        padding: 10px 20px;
+    }
+
+    .logo img {
+        width: 130px;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        color: #092D50;
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #EAF4FF;
+        flex-direction: column;
+        gap: 0;
+        padding: 10px 20px;
+        z-index: 1000;
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .navigation a {
+        padding: 15px 0;
+    }
+
+    /* HERO */
+    .hero img {
+        height: 350px;
+    }
+
+    .hero-overlay {
+        left: 15px;
+        right: 15px;
+        top: 20px;
+        max-width: none;
+        padding: 18px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    /* CERTIFICATIONS */
+    .certifications {
+        padding: 35px 20px;
+    }
+
+    .cert-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .cert-card {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    /* STEPS */
+    .steps {
+        padding: 30px 15px 50px;
+    }
+
+    .steps h2 {
+        font-size: 24px;
+    }
+
+    .step-item {
+        padding: 15px;
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .guide-btn {
+        margin: 25px 0;
+        padding: 14px 18px;
+        font-size: 14px;
+    }
+
+    /* DOCTOR SECTION */
+    .doctor-section {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .text-box {
+        order: 1;
+        width: 100%;
+        height: auto;
+        padding: 25px 20px;
+    }
+
+    .doctor-section img {
+        order: 2;
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+    }
+
+    .text-box h2 {
+        font-size: 24px;
+        margin: 10px 0;
+    }
+
+    .text-box p {
+        font-size: 16px;
+    }
+
+    /* BENEFITS */
+    .benefits {
+        padding: 40px 15px;
+    }
+
+    .benefits h2 {
+        font-size: 24px;
+    }
+
+    .benefit {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    /* EVIDENCE */
+    .evidence {
+        padding: 35px 15px;
+    }
+
+    .evidence h2 {
+        font-size: 25px;
+    }
+
+    .evidence-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .evidence-content {
+        padding: 5px;
+    }
+
+    .evidence-content p {
+        font-size: 15px;
+    }
+
+    .evidence-image img {
+        max-width: 280px;
+    }
+
+    /* RECOMMENDATION */
+    .recommendation {
+        padding: 45px 15px;
+    }
+
+    .recommendation h2 {
+        font-size: 24px;
+    }
+
+    /* RESULTS */
+    .results {
+        padding: 50px 15px;
+    }
+
+    .results h2 {
+        font-size: 24px;
+        margin-bottom: 35px;
+    }
+
+    .result-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .result-grid h3 {
+        font-size: 42px;
+        margin-bottom: 10px;
+    }
+
+    .cta-btn {
+        margin-top: 35px;
+    }
+
+    /* FOOTER */
+    .footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+        padding: 30px 20px;
+    }
+
+    .footer-logo img {
+        margin: 0 auto;
+    }
+
+    .copyright {
+        grid-column: 1;
+    }
+}

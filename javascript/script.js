@@ -24,12 +24,13 @@ popup.addEventListener("click", function(event) {
 
 
 // Find hamburgerikon og menu
-const menuIkon = document.getElementById("menu-ikon");
-const menu = document.getElementById("menu");
+const menuIkon = document.getElementById("menuToggle");
+const menu = document.getElementById("navigation");
 
 // Åbn og luk menuen
-menuIkon.addEventListener("click", function() {
+if (menuIkon && menu) {
+    menuIkon.addEventListener("click", function() {
+        menu.classList.toggle("active");
+    });
+}
 
-    menu.classList.toggle("active");
-
-});
