@@ -30,8 +30,16 @@ body{
 }
 
 .logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
     font-size:32px;
     font-weight:700;
+}
+
+.logo img{
+    width:auto;
+    height:40px;
 }
 
 .nav-links{
@@ -207,12 +215,21 @@ body{
 }
 
 .benefit{
+    display:flex;
+    align-items:center;
+    gap:12px;
     max-width:700px;
     margin:20px auto;
     padding:20px;
     background:#dee8f2;
     border-radius:8px;
     border:1px solid #8ca7c0;
+}
+
+.benefit img{
+    width:20px;
+    height:auto;
+    flex-shrink:0;
 }
 
 /* EVIDENCE */
@@ -228,13 +245,26 @@ body{
     gap:50px;
 }
 
+.evidence-content{
+    padding:20px;
+}
+
 .evidence h2{
     font-size:42px;
     margin-bottom:30px;
 }
 
+.evidence-image{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+}
+
 .evidence-image img{
     width:100%;
+    max-width:430px;
+    height:auto;
+    object-fit:contain;
 }
 
 .btn-outline{
@@ -254,6 +284,14 @@ body{
     text-align:center;
 }
 
+.recommendation .container{
+    padding:20px;
+}
+
+.recommendation h2{
+    margin:30px 0 20px;
+}
+
 .recommendation-icon{
     width:70px;
     height:70px;
@@ -265,6 +303,13 @@ body{
     display:flex;
     justify-content:center;
     align-items:center;
+}
+
+.recommendation-icon img{
+    width:auto;
+    height:48px;
+    max-width:48px;
+    object-fit:contain;
 }
 
 /* RESULTS */
