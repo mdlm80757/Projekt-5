@@ -1,3 +1,5 @@
+<!DOCTYPE html>
+<html lang="da">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,7 +22,7 @@
                 <span></span>
             </button>
 
-            <nav>
+            <nav aria-label="Hovednavigation">
                 <ul class="nav-links">
                     <li><a href="index.html">Om SelfBack</a></li>
                     <li><a href="borgere.html">Til borgere</a></li>
@@ -117,13 +119,25 @@
 
             <h2>Fordele i lægepraksis</h2>
 
-            <div class="benefit"><img src="filer/flueben.png" alt="">Dokumenteret digital løsning til håndtering af rygsmerter</div>
+            <div class="benefit">
+                <img src="filer/flueben.png" alt="">
+                Dokumenteret digital løsning til håndtering af rygsmerter
+            </div>
 
-            <div class="benefit"><img src="filer/flueben.png" alt="">Nem at henvise til og introducere under konsultationen</div>
+            <div class="benefit">
+                <img src="filer/flueben.png" alt="">
+                Nem at henvise til og introducere under konsultationen
+            </div>
 
-            <div class="benefit"><img src="filer/flueben.png" alt="">Hurtig opstart via aktiveringslink</div>
+            <div class="benefit">
+                <img src="filer/flueben.png" alt="">
+                Hurtig opstart via aktiveringslink
+            </div>
 
-            <div class="benefit"><img src="filer/flueben.png" alt="">Understøtter patientens egenhåndtering</div>
+            <div class="benefit">
+                <img src="filer/flueben.png" alt="">
+                Understøtter patientens egenhåndtering
+            </div>
 
         </div>
     </section>
@@ -237,6 +251,14 @@
 
     </footer>
 
-    <script src="js/behandlere.js"></script>
+    <script>
+        const menuBtn = document.querySelector('.menu-toggle');
+        const nav = document.querySelector('.nav-links');
+
+        menuBtn.addEventListener('click', () => {
+            const isOpen = nav.classList.toggle('active');
+            menuBtn.setAttribute('aria-expanded', isOpen);
+        });
+    </script>
 </body>
 </html>
