@@ -1,11 +1,181 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<title>SelfBack – Til borgere</title>
+
+	<!-- CSS -->
+	<link rel="stylesheet" href="style.css">
+
+	<link rel="icon" type="image/png" href="favicon.png" sizes="24x107">
+
+	<!-- JavaScript -->
+	<script src="selfback.js" defer></script>
 </head>
+
 <body>
-    
+
+	<!-- HEADER / NAVIGATION -->
+	
+<header class="header">
+
+    <a href="index.html" class="logo">
+        <img src="Logo & variation.png" alt="SelfBack logo">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">
+        ☰
+    </button>
+
+    <nav class="navigation" id="navigation">
+        <a href="#">Om SelfBack</a>
+        <a href="borgere.html">Til borgere</a>
+        <a href="behandlere.html">Til behandlere</a>
+        <a href="FAQ.html">FAQ</a>
+    </nav>
+
+</header>
+
+	<!-- HERO SECTION -->
+	<section class="hero">
+		<div class="hero-content">
+			<h1>Få mere kontrol over dine rygsmerter</h1>
+			<p>
+				SelfBack giver dig viden, øvelser og personlig vejledning,
+				så du kan håndtere dine rygsmerter i hverdagen.
+				Hør en brugers ærlige oplevelse med personlige rygøvelser derhjemme.
+			</p>
+		</div>
+
+		<div class="hero-video">
+			<!-- Indsæt jeres video eller billede her -->
+			<img src="billede.png"
+				 alt="Person der udfører rygøvelser derhjemme">
+		</div>
+
+	</section>
+	
+<!-- APP CAROUSEL -->
+<section class="app-section">
+    <h2>Tag et kig ind i appen</h2>
+
+<article class="app-slide">
+
+    <div class="app-slide-text">
+        <h3>Følg din udvikling</h3>
+        <p>
+             Få et overblik over din aktivitet og dine fremskridt
+            direkte i appen. Du kan følge dine aktive dage,
+            skridt og personlige milepæle og se, hvordan små
+            fremskridt kan blive en del af din hverdag.
+        </p>
+    </div>
+
+    <img src="DK-Stats.png"
+         alt="Aktivitetsoversigt i SelfBack appen">
+
+</article>
+
+            <article class="app-slide">
+        <div class="app-slide-text">
+            <h3>Enkle øvelser med videoguides</h3>
+            <p>
+            Appen guider dig gennem øvelser med tydelige
+            videoguides og instruktioner. Du kan følge
+            øvelserne i dit eget tempo og bruge den indbyggede
+            timer til at holde styr på træningen. Du behøver
+            ikke træningsudstyr for at komme i gang.
+            </p>
+        </div>
+
+        <img src="DK-Exercise.png"
+             alt="Øvelser med videoguides i SelfBack appen">
+    </article>
+
+            <article class="app-slide">
+        <div class="app-slide-text">
+            <h3>Tilpasser sig din hverdag</h3> 
+            <p>
+            SelfBack tager udgangspunkt i dine behov og din
+            situation. Ved at besvare spørgsmål i appen kan
+            din træningsplan tilpasses løbende efter dine
+            svar, din tid og dine oplevelser med rygsmerter.
+            På den måde får du vejledning, der passer bedre
+            til din hverdag.
+            </p>
+        </div>
+
+        <img src="DK-Tailoring_Questionnaire.png"
+             alt="Spørgsmål og tilpasning i SelfBack appen">
+    </article>
+
+
+        </div>
+
+        <div class="carousel-controls">
+
+            <button class="carousel-arrow" id="prevButton">
+                &#10094;
+            </button>
+
+            <div class="carousel-dots">
+                <button class="carousel-dot"></button>
+                <button class="carousel-dot"></button>
+                <button class="carousel-dot"></button>
+            </div>
+
+            <button class="carousel-arrow" id="nextButton">
+                &#10095;
+            </button>
+
+        </div>
+    </div>
+</section>
+
+
+	<!-- CTA SECTION -->
+	<section class="cta">
+		<h2>Klar til at tage hånd om dine rygsmerter?</h2>
+		<p>
+			Du behøver ikke tage det første skridt alene.<br>
+			Tal med din læge om SelfBack.
+		</p>
+
+		<a href="https://selfback.app/find-klinik" class="cta-button">
+			Spørg din læge
+			<span>&#8594;</span>
+		</a>
+
+		<p class="tagline">
+			Små skridt. Mere bevægelse. Din hverdag.
+		</p>
+	</section>
+
+	<!-- FOOTER -->
+	<footer class="footer">
+		<div class="footer-logo">
+			<img src="Logo__&_variation.png" alt="SelfBack logo">
+		</div>
+
+		<div class="footer-contact">
+			<h3>Kontakt</h3>
+			<p>Kontakt os via selfback.app</p>
+			<p>CVR: 41894334</p>
+		</div>
+
+		<div class="footer-information">
+			<h3>Praktisk information</h3>
+			<a href="https://selfback.app/privatlivspolitik">Privatlivspolitik</a>
+			<a href="https://selfback.app/legal/website-privacy">Cookies og tilgængelighed</a>
+		</div>
+
+		<div class="copyright">
+			<p>© 2027 SelfBack · Alle rettigheder forbeholdes</p>
+		</div>
+	</footer>
+
 </body>
 </html>
