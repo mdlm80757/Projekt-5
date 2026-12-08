@@ -1,13 +1,19 @@
+
+// Tjekker at JavaScript-filen er indlæst korrekt og virker
 console.log("Script virker");
+
+
+// Gemmer hjemmesidens navn i en variabel
+const hjemmesideNavn= "SelfBack";
 
 
 // Finder popup-vinduet
 const popup= document.getElementById("popup");
 
-// Finder kom i gang-knap
+// Finder kom i gang-knappen
 const popupKnap= document.getElementById("komigang-btn");
 
-// Finder luk-knap (x) i popup'en 
+// Finder luk-knappen i popup'en 
 const lukPopup=document.querySelector(".luk-popup");
 
 
@@ -37,6 +43,21 @@ popup.addEventListener("click", function(event){
 // Finder hamburgerikonet
 const menuIkon = document.getElementById("menuToggle");
 
+// Gemmer menupunkterne i et array
+const menuPunkter= [
+    "Om SelfBack",
+    "Til borgere",
+    "Til behandlere",
+    "FAQ"
+];
+
+
+// Viser hvert menupunkt i konsollen
+for(let i= 0; i < menuPunkter.length; i++) {
+    console.log(menuPunkter[i]);
+}
+
+
 // Finder navigationsmenuen
 const menu = document.getElementById("navigation");
 
@@ -44,6 +65,13 @@ const menu = document.getElementById("navigation");
 if (menuIkon && menu) {
     menuIkon.addEventListener("click", function() {
         menu.classList.toggle("active");
+  
+    // Tjekker om menuen er åben eller lukket 
+    if (menu.classList.contains("active")) {
+    console.log ("Menuen er åben");
+    } else{
+    console.log("Menuen er lukket");
+}
     });
 }
 
