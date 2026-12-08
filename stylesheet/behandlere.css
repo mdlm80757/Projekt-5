@@ -243,6 +243,7 @@ body{
 
 .benefits{
     padding:80px 0;
+    border-bottom:1px solid #8ca7c0;
 }
 
 .benefits h2{
@@ -278,7 +279,8 @@ body{
 .evidence h2 {
     font-size: 28px;
     text-align: center;
-    margin-bottom: 10px;
+    margin-bottom: 20px;
+    margin-top: 60px;
 }
 
 .evidence-grid {
@@ -291,12 +293,14 @@ body{
 }
 
 .evidence-content {
+    max-width:480px;
     padding: 10px;
-    text-align: center;
+    text-align: left;
+    margin-left: 0px;
 }
 
 .evidence-content p {
-    margin-bottom: 20px;
+    margin-bottom: 0px;
 }
 
 .evidence-image {
@@ -346,7 +350,13 @@ body{
     margin:30px 0 20px;
 }
 
+.recommendation p{
+    max-width:500px;
+    margin:12px auto;
+}
+
 .recommendation-icon{
+    position:relative;
     width:70px;
     height:70px;
     margin:auto;
@@ -357,9 +367,17 @@ body{
     align-items:center;
 }
 
-.recommendation-icon img{
+.recommendation-symbol{
     width:auto;
     height:48px;
+}
+
+.recommendation-checkmark{
+    position:absolute;
+    top:-22px;
+    right:-12px;
+    width:32px;
+    height:32px;
 }
 
 /* RESULTS */
@@ -480,8 +498,16 @@ body{
         gap: 20px;
     }
 
+    .evidence-content {
+        max-width:320px;
+    }
+
     .evidence-content p {
         font-size: 15px;
+    }
+
+    .recommendation p {
+        max-width:280px;
     }
 
     .results h2 {
@@ -792,7 +818,7 @@ body{
     }
 
     .evidence-content{
-        text-align:left;
+        max-width:260px;
     }
 
     .evidence-content p{
@@ -819,37 +845,19 @@ body{
     }
 
     .recommendation-icon{
-        position:relative;
         width:54px;
         height:54px;
     }
 
-    .recommendation-icon img{
+    .recommendation-symbol{
         height:40px;
     }
 
-    .recommendation-icon::after{
-        content:"";
-        position:absolute;
-        top:-1px;
-        right:-1px;
-        width:7px;
-        height:11px;
-        border:solid #FFFFFF;
-        border-width:0 2px 2px 0;
-        transform:rotate(45deg);
-    }
-
-    .recommendation-icon::before{
-        content:"";
-        position:absolute;
-        top:-7px;
-        right:-7px;
-        width:22px;
-        height:22px;
-        border:2px solid #FFFFFF;
-        border-radius:50%;
-        background:#2F80ED;
+    .recommendation-checkmark{
+        top:-17px;
+        right:-10px;
+        width:26px;
+        height:26px;
     }
 
     .recommendation h2{
@@ -858,7 +866,7 @@ body{
     }
 
     .recommendation p{
-        max-width:430px;
+        max-width:400px;
         margin:12px auto;
         font-size:14px;
         line-height:1.3;
