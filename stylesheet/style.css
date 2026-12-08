@@ -388,94 +388,69 @@ body {
     margin-top: -40px;
 }
 
-
-.komigang{
-   background-color: #092D50;
-   color: #ffffff;
-   text-align: center;
-   padding: 50px;
-}
-
-
-.komigang-indhold{   
- margin: 0 auto;
- display: flex;
- flex-direction: column;
- align-items: center;
- gap: 25px;
-}
-
-.komigang-indhold h2{
-    font-size: 42px;
-}
-
-.komigang-indhold p{
-    font-size: 22px;
-    line-height: 1.6;
-}
-
-.komigang button{
-    width: 160px;
-    height: 40px;
-    border-radius: 10px;
-    border:#2F80ED;
-    background-color:#2F80ED;
-    color: #ffffff;
-    font-weight: 600;
-    cursor: pointer;
-    font-size: 16px;
-}
-
-.komigang .slogan{
-    font-size: 16px;
-    color:  #d1d1d1;
-}
-
-/* FOOTER */
-.footer{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    box-sizing: border-box;
-    background-color: #ffffff;
-    padding: 50px;
-}
-
-
-.footer-logo img{
-    width: 180px;
-    height: 50px;
-    margin-top: 30px;
-}
-
-
-.kontakt-indhold, 
-.information-indhold{
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-
-.kontakt-indhold h4, 
-.information-indhold h4{
-    font-size: 16px;
-    font-weight: 700;
-}
-
-
-.kontakt-indhold p, 
-.information-indhold p{
-    font-size: 16px;
-}
-
-
-
-
-.copyright{
+/* CTA – BORGERSIDE */
+.cta {
+    background: #092D50;
+    color: #FFFFFF;
     text-align: center;
     padding: 65px 20px;
 }
 
+.cta h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.cta-button {
+    display: inline-flex;
+    gap: 15px;
+    padding: 14px 25px;
+    border-radius: 30px;
+    background: #3285E8;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.tagline {
+    margin-top: 22px;
+    font-size: 12px;
+}
+
+/* FOOTER */
+.footer {
+    background: #F9FAFA;
+    padding: 40px 5% 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-logo img {
+    width: 120px;
+}
+
+.footer a {
+    color: #092D50;
+    text-decoration: none;
+}
+
+.footer-information a {
+    display: block;
+}
+
+.copyright {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #888888;
+}
 @media (max-width: 768px){
    
 body{
