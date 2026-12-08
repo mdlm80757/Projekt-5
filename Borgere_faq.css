@@ -52,14 +52,23 @@ body {
 .container {
     width: 100%;
 }
-/* HAMBURGERMENU */
-.menu-toggle {
-    display: none;
-    background: none;
-    border: none;
-    color: #092D50;
-    font-size: 30px;
-    cursor: pointer;
+
+.menu-toggle{
+    display:none;
+    width:44px;
+    height:44px;
+    border:0;
+    background:transparent;
+    cursor:pointer;
+}
+
+.menu-toggle span{
+    display:block;
+    width:26px;
+    height:3px;
+    margin:5px auto;
+    border-radius:3px;
+    background:#092D50;
 }
 
 
@@ -223,7 +232,10 @@ body {
     font-size: 12px;
 }
 
-/* FAQ-SIDE */
+
+
+
+/* FAQ LAYOUT */
 .faq-section {
     max-width: 1250px;
     min-height: 610px;
@@ -234,6 +246,43 @@ body {
     gap: 60px;
 }
 
+.faq-list {
+    width: 100%;
+    min-width: 0;
+}
+
+.faq-search {
+    width: 100%;
+    max-width: none;
+    margin: 0 0 20px;
+    padding: 0;
+}
+
+.faq-search label {
+    display: block;
+    margin-bottom: 10px;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 600;
+    color: #092D50;
+}
+
+.faq-search input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #C8D9E5;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 400;
+    color: #092D50;
+}
+.faq-answer {
+    display: none;
+    padding: 0 22px 22px;
+    line-height: 1.6;
+    font-size: 13px;
+}
 .eyebrow {
     font-size: 12px;
     font-weight: bold;
@@ -325,45 +374,49 @@ body {
 
 @media (max-width: 700px) {
 
-    .header {
-        position: relative;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        gap: 0;
-    }
+   .header {
+    position: relative;
+    z-index: 100;
+}
 
-    .menu-toggle {
-        display: block;
-    }
+   .menu-toggle {
+    display: block;
+    width: 44px;
+    height: 44px;
+    font-size: 28px;
+}
+.navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 85%;
+    padding: 15px;
+    background: #EAF4FF;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    z-index: 100;
+    border-radius: 15px;
+    box-shadow: 0 12px 20px rgba(9,45,80,0.12);
+}
 
-    .navigation {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background: #EAF4FF;
-        flex-direction: column;
-        gap: 0;
-        padding: 10px 20px;
-        z-index: 1000;
-    }
+.navigation.active {
+    display: flex;
+}
 
-    .navigation.active {
-        display: flex;
-    }
-
-    .navigation a {
-        display: block;
-        padding: 15px 0;
-        font-size: 16px;
-    }
-
-    .hero h1 {
+.navigation a {
+    padding: 10px;
+}
+   
+.hero h1 {
         font-size: 26px;
     }
-
+ .hero p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
     .hero-video {
         height: 210px;
     }

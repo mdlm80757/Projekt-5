@@ -61,6 +61,35 @@ questions.forEach(question => {
 });
 
 
+// FAQ – SØGEFUNKTION
+const faqSearch = document.getElementById("faqSearch");
+const faqItems = document.querySelectorAll(".faq-item");
+const faqCount = document.getElementById("faqCount");
+
+if (faqSearch && faqCount && faqItems.length > 0) {
+
+    function searchFAQ() {
+        const searchText = faqSearch.value.toLowerCase();
+        let visibleCount = 0;
+
+        for (let i = 0; i < faqItems.length; i++) {
+            const question = faqItems[i].textContent.toLowerCase();
+
+            if (question.includes(searchText)) {
+                faqItems[i].hidden = false;
+                visibleCount++;
+            } else {
+                faqItems[i].hidden = true;
+            }
+        }
+
+        faqCount.textContent = visibleCount + " spørgsmål fundet";
+    }
+
+    faqSearch.addEventListener("input", searchFAQ);
+}
+
+
 // MOBILMENU
 const menuToggle = document.getElementById("menuToggle");
 const navigation = document.getElementById("navigation");

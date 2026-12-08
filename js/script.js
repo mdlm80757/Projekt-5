@@ -33,14 +33,17 @@ popup.addEventListener("click", function(event){
 });
 
 
-// Finder hamburgerikon i mobilmenuen
-const menuIkon= document.getElementById("meni-ikon");
+
+// Finder hamburgerikonet
+const menuIkon = document.getElementById("menuToggle");
 
 // Finder navigationsmenuen
-const menu= document-getElementById("menu");
+const menu = document.getElementById("navigation");
 
 // Åbner og lukker mobilmenuen ved klik
-menuIkon.addEventListener("click", function(){
-    menu.classList.toggle("active");
-});
+if (menuIkon && menu) {
+    menuIkon.addEventListener("click", function() {
+        menu.classList.toggle("active");
+    });
+}
 
