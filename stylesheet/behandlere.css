@@ -102,9 +102,20 @@ body{
     z-index:2;
     max-width:480px;
     padding:24px;
-    background:rgba(255,255,255,0.88);
+    background:rgba(9,45,80,0.88);
     border-radius:16px;
     box-shadow:0 12px 30px rgba(9,45,80,0.12);
+    color:#fff;
+}
+
+.hero-overlay .tag{
+    color:#092D50;
+    border-color:#092D50;
+    background:#EAF4FF;
+}
+
+.hero-overlay h1{
+    color:#fff;
 }
 
 .tag{
