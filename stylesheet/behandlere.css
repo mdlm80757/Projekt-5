@@ -153,6 +153,13 @@ body{
     font-size:32px;
 }
 
+.cert-icon-image{
+    display:block;
+    width:32px;
+    height:32px;
+    object-fit:contain;
+}
+
 /* STEPS */
 
 .steps{
@@ -201,6 +208,24 @@ body{
     border-radius:40px;
     padding:18px 30px;
     background:#f4f7fb;
+}
+
+.guide-btn-content{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    min-width:0;
+}
+
+.guide-btn-icon{
+    display:block;
+    width:auto;
+    height:40px;
+    flex-shrink:0;
+}
+
+.guide-btn-label{
+    min-width:0;
 }
 
 /* DOCTOR SECTION */
@@ -274,6 +299,8 @@ body{
 
 .evidence {
     padding: 15px 40px;
+    border-bottom: 1px solid #8ca7c0;
+    padding-bottom: 60px;
 }
 
 .evidence h2 {
@@ -698,13 +725,23 @@ body{
 
     .guide-btn{
         gap:12px;
+        align-items:center;
     }
 
     .text-box{
-        position:absolute;
-        top:10px;
-        width:55%;
-        padding:8px 10px;
+        position:static;
+        order:2;
+        width:100%;
+        padding:16px;
+    }
+
+    .doctor-section{
+        display:flex;
+        flex-direction:column;
+    }
+
+    .doctor-section img{
+        order:1;
     }
 
     .evidence-content{
