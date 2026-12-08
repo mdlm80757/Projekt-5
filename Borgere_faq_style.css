@@ -1,0 +1,415 @@
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    color: #092D50;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+/* HEADER OG NAVIGATION */
+.header {
+    background: #EAF4FF;
+    min-height: 65px;
+    padding: 10px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+    display: block;
+}
+
+/* NAVIGATION */
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #092D50;
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: #3285E8;
+}
+
+/* CONTAINER */
+.container {
+    width: 100%;
+}
+/* HAMBURGERMENU */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #092D50;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* HERO – BORGERSIDE */
+.hero {
+    background: #092D50;
+    color: #FFFFFF;
+    padding: 40px 5%;
+}
+
+.hero-content,
+.hero-video {
+    max-width: 1100px;
+    margin: 0 auto 25px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 600px;
+    line-height: 1.5;
+    font-size: 20px;
+}
+
+.hero-video {
+    height: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.hero-video img,
+.hero-video iframe {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: none;
+}
+
+/* APP-KARUSEL – BORGERSIDE */
+.app-section {
+    padding: 75px 5% 65px;
+    text-align: center;
+}
+
+.app-section h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.carousel {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.app-slide {
+    display: none;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    text-align: left;
+}
+
+.app-slide.active {
+    display: grid;
+}
+
+.app-slide-text h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.app-slide-text p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.app-slide img {
+    width: 300px;
+    height: 600px;
+    object-fit: contain;
+    margin: auto;
+}
+
+/* KARUSEL-KNAPPER */
+.carousel-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.carousel-arrow {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: #EAF4FF;
+    color: #092D50;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.carousel-arrow:hover {
+    background: #3285E8;
+    color: #FFFFFF;
+}
+
+.carousel-dots {
+    display: flex;
+    gap: 12px;
+}
+
+.carousel-dot {
+    width: 14px;
+    height: 14px;
+    border: 2px solid #092D50;
+    border-radius: 50%;
+    background: #FFFFFF;
+    cursor: pointer;
+}
+
+.carousel-dot.active {
+    background: #092D50;
+}
+
+/* CTA – BORGERSIDE */
+.cta {
+    background: #092D50;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.cta h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.cta-button {
+    display: inline-flex;
+    gap: 15px;
+    padding: 14px 25px;
+    border-radius: 30px;
+    background: #3285E8;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.tagline {
+    margin-top: 22px;
+    font-size: 12px;
+}
+
+/* FAQ-SIDE */
+.faq-section {
+    max-width: 1250px;
+    min-height: 610px;
+    margin: auto;
+    padding: 90px 20px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 60px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.faq-heading h1 {
+    font-size: 38px;
+    max-width: 300px;
+}
+
+.faq-item {
+    border: 1px solid #C8D9E5;
+    border-radius: 8px;
+    margin-bottom: 2px;
+    overflow: hidden;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 24px 22px;
+    border: none;
+    background: #FFFFFF;
+    color: #092D50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.faq-icon {
+    font-size: 22px;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 22px 22px;
+    line-height: 1.6;
+}
+
+.faq-item.active {
+    background: #092D50;
+    color: #FFFFFF;
+}
+
+.faq-item.active .faq-question {
+    background: #092D50;
+    color: #FFFFFF;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+}
+
+/* FOOTER */
+.footer {
+    background: #F9FAFA;
+    padding: 40px 5% 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-logo img {
+    width: 120px;
+}
+
+.footer a {
+    color: #092D50;
+    text-decoration: none;
+}
+
+.footer-information a {
+    display: block;
+}
+
+.copyright {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #888888;
+}
+
+
+
+@media (max-width: 700px) {
+
+    .header {
+        position: relative;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #EAF4FF;
+        flex-direction: column;
+        gap: 0;
+        padding: 10px 20px;
+        z-index: 1000;
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .navigation a {
+        display: block;
+        padding: 15px 0;
+        font-size: 16px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero-video {
+        height: 210px;
+    }
+
+    .app-section {
+        padding: 50px 20px;
+    }
+
+    .app-slide {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .app-slide img {
+        height: 340px;
+        width: auto;
+        max-width: 100%;
+    }
+
+    .faq-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 45px 20px;
+    }
+
+    .faq-heading h1 {
+        font-size: 30px;
+    }
+
+    .faq-question {
+        font-size: 16px;
+        padding: 20px 15px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-logo img {
+        margin: auto;
+    }
+
+    .copyright {
+        grid-column: 1;
+    }
+}
+

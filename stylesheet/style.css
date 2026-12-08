@@ -5,7 +5,6 @@
 
 }
 
-
 body {
     background-color: #ffffff;
     color: #092D50;
@@ -13,16 +12,18 @@ body {
 }
 
 
-/* HEADER OG NAVIGATION */
-.header {
-    background: #EAF4FF;
-    min-height: 65px;
-    padding: 10px 4%;
+/* NAVIGATION */
+.navbar{
     display: flex;
     align-items: center;
+<<<<<<< HEAD
     justify-content: space-between;
     width: 100%;
     position: relative;
+=======
+    padding: 20px;
+    background-color: #EAF4FF;
+>>>>>>> 008cf4d00e699fe4dcfca69c64400e3840e47392
 }
 .logo img {
     width: 150px;
@@ -44,9 +45,9 @@ body {
     font-weight: 600;
 }
 
-.navigation a:hover,
-.navigation a.active {
-    color: #3285E8;
+.menu{
+    display: flex;
+    gap: 40px;
 }
 
 /* HAMBURGERMENU */
@@ -59,14 +60,12 @@ body {
     cursor: pointer;
 }
 
-/* CONTAINER */
-.container {
+/* HERO- SEKTION */
+.container{
     width: 100%;
+    margin: 0 auto;
 }
 
-h1, h2, h3 {
-    font-family: "Roboto", Arial, sans-serif;
-} 
 
 .hero{
     display: flex;
@@ -85,7 +84,6 @@ h1, h2, h3 {
     padding: 25px;
     padding-bottom: 45px;
     z-index: 2;
-   
 }
 
 
@@ -93,7 +91,6 @@ h1, h2, h3 {
 .hero-text h1{
     font-weight: 700;
     font-size: 42px;
-   
 }
 
 
@@ -109,24 +106,21 @@ h1, h2, h3 {
 
 
 .hero-billede{
-    margin-left: -54px;
-    
+    margin-left: -54px; 
 }
 
 .hero-billede img{
     width: 100%;
     height: 100%;
     object-fit: cover;
-
-
 }
 
 
+/* CALL TO ACTION-KNAPPER */
 .primary-button{
     display: flex;
     gap: 40px;
     margin-top: 10px;
- 
 }
 
 .komigang-btn{
@@ -150,12 +144,11 @@ h1, h2, h3 {
     color: #092D50;
     font-weight: 600;
     cursor: pointer;
-    font-size: 16px;
-
-    
+    font-size: 16px;    
 }
 
 
+/* POPUP */
 .popup{
     display: none;
     position: fixed;
@@ -168,7 +161,6 @@ h1, h2, h3 {
     background-color: #ffffff;
     z-index: 20;
     box-sizing: border-box;
-    
 }
 
 
@@ -183,7 +175,6 @@ h1, h2, h3 {
     border-radius: 20px;
     text-align: center;
     box-sizing: border-box;
-
 }
 
 
@@ -194,14 +185,12 @@ h1, h2, h3 {
     font-size: 30px;
     cursor: pointer;
     color: #092D50;
-
 }
 
 
 .mobil-mockup{
     width: 80px;
     margin-bottom: 12px;
-   
 }
 
 
@@ -254,9 +243,10 @@ h1, h2, h3 {
     margin-top: 25px;
     font-size: 14px;
     color: #d1d1d1;
-
 }
 
+
+/* GODKENDELSER */
 .godkendelser-box{
     display: flex;
     justify-content: center;
@@ -265,16 +255,17 @@ h1, h2, h3 {
 }
 
 .godkendelser-box img{
-    width: 75%;
+    max-width: 75%;
+   
 }
 
 
-
+/* SÅDAN VIRKER SELFBACK */
 .saadan-virker-selfback{
     text-align: center;
     padding-bottom: 60px;
- 
 }
+
 .saadan-virker-selfback h2{
     font-size: 32px;
     padding-bottom: 50px;
@@ -283,7 +274,7 @@ h1, h2, h3 {
 .steps{
     display: flex;
     justify-content: center;
-    gap: 28px;
+    gap: 30px;
 }
 
 .step1,
@@ -301,18 +292,16 @@ h1, h2, h3 {
 
 
 .cirkel{
-    width: 160px;
-    height: 160px;
-    background-color: #EAF4FF;
-    border-radius: 90px;
     display: flex;
     justify-content: center;
     align-items: center;
+    width: 150px;
+    height: 150px;
+    background-color: #EAF4FF;
+    border-radius: 90px;
     margin:0 auto 15px;
-
-
-
 }
+
 .step1 h3,
 .step2 h3,
 .step3 h3{
@@ -326,33 +315,29 @@ h1, h2, h3 {
     font-size: 15px;
 }
 
-
 .pil img{
     width: 70px;
 }
 
 .pil{
     margin-top: 65px;
-
-  
 }
 
 
+/* BRUGEROPLEVELSE */
 .brugeroplevelse{
     display: flex;
     justify-content: center;
     padding-bottom: 60px;
 }
 
-
 .anbefalings-indhold{
     display: flex;
-    border-radius: 20px;
-    width: 1100px;
-    max-width: 74%;
+    border-radius: 30px;
+    width: 940px;
+    max-width: 100%;
     background-color: #EAF4FF;
     overflow: hidden;
-
 }
 
 .bruger-billede{
@@ -364,18 +349,15 @@ h1, h2, h3 {
     width: 100%;
     height: 100%;
     object-fit: cover;
-
-   
-
 }
 
+/* ANBEFALINGS- SEKTION */
 .anbefalings-tekst{
     display: flex;
     flex-direction: column;
     gap: 8px;
     width: 100%;
     padding: 15px;
-   
 }
 
 
@@ -397,25 +379,142 @@ h1, h2, h3 {
     font-weight: 600;
     color: #000000;
     opacity: 41%;
-
 }
 
 .stjerner{
     width: 105px;
     margin-top: -40px;
-
-    
 }
 
-/* CTA – index-side */
-.cta {
-    background: #092D50;
-    color: #FFFFFF;
+
+.komigang{
+   background-color: #092D50;
+   color: #ffffff;
+   text-align: center;
+   padding: 50px;
+}
+
+
+.komigang-indhold{   
+ margin: 0 auto;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 25px;
+}
+
+.komigang-indhold h2{
+    font-size: 42px;
+}
+
+.komigang-indhold p{
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+.komigang button{
+    width: 160px;
+    height: 40px;
+    border-radius: 10px;
+    border:#2F80ED;
+    background-color:#2F80ED;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.komigang .slogan{
+    font-size: 16px;
+    color:  #d1d1d1;
+}
+
+/* FOOTER */
+.footer{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    box-sizing: border-box;
+    background-color: #ffffff;
+    padding: 50px;
+}
+
+
+.footer-logo img{
+    width: 180px;
+    height: 50px;
+    margin-top: 30px;
+}
+
+
+.kontakt-indhold, 
+.information-indhold{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.kontakt-indhold h4, 
+.information-indhold h4{
+    font-size: 16px;
+    font-weight: 700;
+}
+
+
+.kontakt-indhold p, 
+.information-indhold p{
+    font-size: 16px;
+}
+
+
+
+
+.copyright{
     text-align: center;
     padding: 65px 20px;
 }
 
-.cta h2 {
+@media (max-width: 768px){
+   
+body{
+    width: 768px;
+}
+
+
+.container{
+    width: 100%;
+}
+    .navbar{
+    position: relative;
+    flex-direction: row;
+    justify-content: space-between;
+    max-width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+   }
+
+   .selfback-logo img{
+    width: 160px;
+    padding: 10px;
+   }
+
+
+.menu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #EAF4FF;
+    flex-direction: column;
+    z-index: 100;
+
+  
+
+}
+
+.menu-button{
+    display: block;
     font-size: 30px;
     margin-bottom: 20px;
 }
@@ -458,7 +557,12 @@ h1, h2, h3 {
 
 .footer a {
     color: #092D50;
-    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 10px;
+
 }
 
 .footer-information a {
@@ -472,7 +576,13 @@ h1, h2, h3 {
 }
 
 
+.hero{
+    flex-direction: column-reverse;
+    background-color: #092D50;
+    text-align: center;
+}
 
+}
 /* MOBILVERSION – INDEX */
 @media (max-width: 600px) {
 
@@ -526,8 +636,8 @@ h1, h2, h3 {
     display: flex;
     flex-direction: row;
     width: 100%;
-    height: 310px;
-    overflow: hidden;
+    background-image: none;
+
 }
 
 .hero-text {
@@ -560,24 +670,67 @@ h1, h2, h3 {
 .hero-billede img {
     display: block;
     width: 100%;
-    height: 310px;
-    object-fit: cover;
+    padding: 40px;
+    align-self: center;
 }
 
-/* KNAPPER */
-.primary-button {
-    display: flex;
+.ny-linje{
+    display: inline;
+}
+
+.hero-billede img{
+    width: 100%;
+    border-radius: 30px;
+}
+
+.hero-text h1{
+    font-size: 40px;
+    margin-top: -20px;
+    text-align: center;
+
+}
+
+.hero-text p{
+    font-size: 24px;
+    text-align: center;
+    
+}
+
+.primary-button{
     flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-    margin-top: 5px;
+    padding: 20px;
 }
 
-.komigang-btn,
-.laesmere-btn {
-    width: 125px;
-    height: 36px;
-    font-size: 12px;
+ 
+.komigang-btn{
+    width: 100%;
+    height: 55px;
+    font-size: 20px;
+}
+
+
+.laesmere-btn{
+    width: 100%;
+    height: 55px;
+    font-size: 20px;
+
+}
+
+
+.saadan-virker-selfback h2{
+    text-align: center;
+    padding: 40px;
+}
+
+
+.steps{
+    flex-direction: column;
+    align-items: center;  
+}
+
+
+.pil{
+    display: none;
 }
 
 
@@ -586,53 +739,16 @@ h1, h2, h3 {
         margin: 30px 15px 45px;
     }
 
-    .godkendelser-box img {
-        width: 100%;
-    }
+.anbefalings-indhold{
+    flex-direction: column;
+    width: 90%;
+    background-color: #EAF4FF;
+    padding: 0;
+}
 
-    /* SÅDAN VIRKER SELFBACK */
-    .saadan-virker-selfback {
-        padding: 0 20px 45px;
-    }
-
-    .saadan-virker-selfback h2 {
-        font-size: 25px;
-        padding-bottom: 30px;
-    }
-
-    .steps {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 30px;
-    }
-
-    .step1,
-    .step2,
-    .step3 {
-        width: 100%;
-        max-width: 280px;
-    }
-
-    .cirkel {
-        width: 130px;
-        height: 130px;
-    }
-
-    .step1 h3,
-    .step2 h3,
-    .step3 h3 {
-        font-size: 21px;
-    }
-
-    .pil {
-        display: none;
-    }
-
-    /* BRUGEROPLEVELSE */
-    .brugeroplevelse {
-        padding: 0 15px 40px;
-    }
+.footer-logo img{
+    width: 160px;
+}
 
     .anbefalings-indhold {
         display: flex;
