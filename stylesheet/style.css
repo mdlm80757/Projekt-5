@@ -11,20 +11,16 @@ body {
      font-family: "Inter", Arial, sans-serif;
 }
 
-
-/* NAVIGATION */
-.navbar{
+/* HEADER OG NAVIGATION */
+.header {
+    background: #EAF4FF;
+    min-height: 65px;
+    padding: 10px 4%;
     display: flex;
     align-items: center;
-<<<<<<< HEAD
     justify-content: space-between;
-    width: 100%;
-    position: relative;
-=======
-    padding: 20px;
-    background-color: #EAF4FF;
->>>>>>> 008cf4d00e699fe4dcfca69c64400e3840e47392
 }
+
 .logo img {
     width: 150px;
     height: auto;
@@ -41,13 +37,19 @@ body {
 .navigation a {
     text-decoration: none;
     color: #092D50;
+    font-family: "Inter", Arial, sans-serif;
     font-size: 17px;
     font-weight: 600;
 }
 
-.menu{
-    display: flex;
-    gap: 40px;
+.navigation a:hover,
+.navigation a.active {
+    color: #3285E8;
+}
+
+/* CONTAINER */
+.container {
+    width: 100%;
 }
 
 /* HAMBURGERMENU */
