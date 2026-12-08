@@ -8,7 +8,7 @@
 	<title>SelfBack – Til borgere</title>
 
 	<!-- CSS -->
-	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="Borgere_faq.css">
 
 	<link rel="icon" type="image/png" href="favicon.png" sizes="24x107">
 
@@ -58,82 +58,70 @@
 
 	</section>
 	
+
 <!-- APP CAROUSEL -->
 <section class="app-section">
     <h2>Tag et kig ind i appen</h2>
 
-<article class="app-slide">
+    <div class="carousel">
 
-    <div class="app-slide-text">
-        <h3>Følg din udvikling</h3>
-        <p>
-             Få et overblik over din aktivitet og dine fremskridt
-            direkte i appen. Du kan følge dine aktive dage,
-            skridt og personlige milepæle og se, hvordan små
-            fremskridt kan blive en del af din hverdag.
-        </p>
+        <article class="app-slide active">
+            <div class="app-slide-text">
+                <h3>Følg din udvikling</h3>
+                <p>
+                    Få et overblik over din aktivitet og dine fremskridt
+                    direkte i appen. Du kan følge dine aktive dage,
+                    skridt og personlige milepæle og se, hvordan små
+                    fremskridt kan blive en del af din hverdag.
+                </p>
+            </div>
+            <img src="DK-Stats.png" alt="Aktivitetsoversigt i SelfBack appen">
+        </article>
+
+        <article class="app-slide">
+            <div class="app-slide-text">
+                <h3>Enkle øvelser med videoguides</h3>
+                <p>
+                    Appen guider dig gennem øvelser med tydelige
+                    videoguides og instruktioner. Du kan følge
+                    øvelserne i dit eget tempo og bruge den indbyggede
+                    timer til at holde styr på træningen. Du behøver
+                    ikke træningsudstyr for at komme i gang.
+                </p>
+            </div>
+            <img src="DK-Exercise.png" alt="Øvelser med videoguides i SelfBack appen">
+        </article>
+
+        <article class="app-slide">
+            <div class="app-slide-text">
+                <h3>Tilpasser sig din hverdag</h3>
+                <p>
+                    SelfBack tager udgangspunkt i dine behov og din
+                    situation. Ved at besvare spørgsmål i appen kan
+                    din træningsplan tilpasses løbende efter dine
+                    svar, din tid og dine oplevelser med rygsmerter.
+                    På den måde får du vejledning, der passer bedre
+                    til din hverdag.
+                </p>
+            </div>
+            <img src="DK-Tailoring_Questionnaire.png" alt="Spørgsmål og tilpasning i SelfBack appen">
+        </article>
+
     </div>
 
-    <img src="DK-Stats.png"
-         alt="Aktivitetsoversigt i SelfBack appen">
+    <div class="carousel-controls">
+        <button class="carousel-arrow" id="prevButton">&#10094;</button>
 
-</article>
-
-            <article class="app-slide">
-        <div class="app-slide-text">
-            <h3>Enkle øvelser med videoguides</h3>
-            <p>
-            Appen guider dig gennem øvelser med tydelige
-            videoguides og instruktioner. Du kan følge
-            øvelserne i dit eget tempo og bruge den indbyggede
-            timer til at holde styr på træningen. Du behøver
-            ikke træningsudstyr for at komme i gang.
-            </p>
+        <div class="carousel-dots">
+            <button class="carousel-dot active"></button>
+            <button class="carousel-dot"></button>
+            <button class="carousel-dot"></button>
         </div>
 
-        <img src="DK-Exercise.png"
-             alt="Øvelser med videoguides i SelfBack appen">
-    </article>
-
-            <article class="app-slide">
-        <div class="app-slide-text">
-            <h3>Tilpasser sig din hverdag</h3> 
-            <p>
-            SelfBack tager udgangspunkt i dine behov og din
-            situation. Ved at besvare spørgsmål i appen kan
-            din træningsplan tilpasses løbende efter dine
-            svar, din tid og dine oplevelser med rygsmerter.
-            På den måde får du vejledning, der passer bedre
-            til din hverdag.
-            </p>
-        </div>
-
-        <img src="DK-Tailoring_Questionnaire.png"
-             alt="Spørgsmål og tilpasning i SelfBack appen">
-    </article>
-
-
-        </div>
-
-        <div class="carousel-controls">
-
-            <button class="carousel-arrow" id="prevButton">
-                &#10094;
-            </button>
-
-            <div class="carousel-dots">
-                <button class="carousel-dot"></button>
-                <button class="carousel-dot"></button>
-                <button class="carousel-dot"></button>
-            </div>
-
-            <button class="carousel-arrow" id="nextButton">
-                &#10095;
-            </button>
-
-        </div>
+        <button class="carousel-arrow" id="nextButton">&#10095;</button>
     </div>
 </section>
+
 
 
 	<!-- CTA SECTION -->

@@ -1,240 +1,272 @@
 <!DOCTYPE html>
 <html lang="da">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   
-    
-    
+
     <title>Kampagneside</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="stylesheet/style.css">
+
+    <!-- JavaScript -->
     <script src="javascript/script.js" defer></script>
 </head>
 
-
-
 <body>
 
-<!-- HEADER / NAVIGATION -->
-<header class="header">
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
 
-    <a href="index.html" class="logo">
-        <img src="img/selfback-logo.svg" alt="SelfBack logo">
-    </a>
+        <a href="index.html" class="logo">
+            <img src="img/selfback-logo.svg" alt="SelfBack logo">
+        </a>
 
-    <button class="menu-toggle" id="menuToggle">
-        ☰
-    </button>
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
 
-    <nav class="navigation" id="navigation">
-        <a href="index.html">Om SelfBack</a>
-        <a href="borgere.html">Til borgere</a>
-        <a href="behandlere.html">Til behandlere</a>
-        <a href="faq.html">FAQ</a>
-    </nav>
+        <nav class="navigation" id="navigation">
+            <a href="index.html">Om SelfBack</a>
+            <a href="borgere.html">Til borgere</a>
+            <a href="behandlere.html">Til behandlere</a>
+            <a href="faq.html">FAQ</a>
+        </nav>
 
-</header>
-
-<div class="container">
+    </header>
 
 
-<section class="hero">
+    <!-- MAIN CONTENT -->
+    <main class="container">
 
-<div class="hero-text">
-    
-    <h1>Få hjælp til dine<br> rygsmerter</h1>
-    <p>SelfBack er en digital løsning, der hjælper 
-    <span class="ny-linje"> dig med at håndtere og reducere dine</span>
-    <span class="ny-linje"> rygsmerter med øvelser, viden og</span>
-    <span class="ny-linje"> personlig vejledning</span></p>
+        <!-- HERO SECTION -->
+        <section class="hero">
 
+            <div class="hero-text">
 
-<div class="primary-button">
+                <h1>Få hjælp til dine<br> rygsmerter</h1>
 
-    <button id="komigang-btn" class="komigang-btn">
-        Kom i gang
-    </button>
+                <p>
+                    SelfBack er en digital løsning, der hjælper
+                    <span class="ny-linje">dig med at håndtere og reducere dine</span>
+                    <span class="ny-linje">rygsmerter med øvelser, viden og</span>
+                    <span class="ny-linje">personlig vejledning</span>
+                </p>
 
-    <button class="laesmere-btn" onclick="window.open('https://selfback.app', '_blank')">
-        Læs mere
-    </button>
+                <div class="primary-button">
 
-</div>
-</div>
+                    <button id="komigang-btn" class="komigang-btn">
+                        Kom i gang
+                    </button>
 
+                    <button class="laesmere-btn"
+                        onclick="window.open('https://selfback.app', '_blank')">
+                        Læs mere
+                    </button>
 
+                </div>
 
-<div class="hero-billede">
-    <img src="img/borgere-img.jpg" alt="hero-billede">
-</div>
+            </div>
 
-</section>
+            <div class="hero-billede">
+                <img src="img/borgere-img.jpg" alt="Person med rygsmerter">
+            </div>
 
-
-
-
-<div class="godkendelser-box">
-    <img src="img/godkendelser.svg" alt="godkendelser">
-</div>
-
+        </section>
 
 
+        <!-- GODKENDELSER -->
+        <div class="godkendelser-box">
+            <img src="img/godkendelser.svg" alt="Godkendelser">
+        </div>
 
 
-<section class="saadan-virker-selfback">
+        <!-- SÅDAN VIRKER SELFBACK -->
+        <section class="saadan-virker-selfback">
 
-    <h2>Sådan virker SelfBack</h2>
+            <h2>Sådan virker SelfBack</h2>
 
-<div class="steps">
+            <div class="steps">
 
-<div class="step1">
-<div class="cirkel">
-    <img src="img/mobil-ikon.svg" alt="mobil-billede">
+                <div class="step1">
+
+                    <div class="cirkel">
+                        <img src="img/mobil-ikon.svg" alt="Mobil">
+                    </div>
+
+                    <h3>Download appen</h3>
+                    <p>Hent Selfback på din mobil</p>
+
+                </div>
+
+                <div class="pil">
+                    <img src="img/pil.svg" alt="Pil">
+                </div>
+
+                <div class="step2">
+
+                    <div class="cirkel">
+                        <img src="img/list-ikon.svg" alt="Liste">
+                    </div>
+
+                    <h3>Besvar spørgsmål</h3>
+                    <p>Få indsigt i dine rygsmerter</p>
+
+                </div>
+
+                <div class="pil">
+                    <img src="img/pil.svg" alt="Pil">
+                </div>
+
+                <div class="step3">
+
+                    <div class="cirkel">
+                        <img src="img/vægt-ikon.svg" alt="Vægt">
+                    </div>
+
+                    <h3>Få din personlige plan</h3>
+                    <p>Øvelser og vejledning, der passer til dig</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BRUGEROPLEVELSE -->
+        <section class="brugeroplevelse">
+
+            <div class="anbefalings-indhold">
+
+                <div class="bruger-billede">
+                    <img src="img/brugeroplevelse.jpg" alt="Brugeroplevelse">
+                </div>
+
+                <div class="anbefalings-tekst">
+
+                    <h2>Brugeroplevelse</h2>
+
+                    <p>
+                        “Jeg er glad for min læge anbefalede mig SelfBack.
+                        <span class="ny-linje">Appen har givet mig den støtte og vejledning, jeg</span>
+                        <span class="ny-linje">havde brug for til at håndtere mine rygsmerter.</span>
+                        <span class="ny-linje">Den har hjulpet mig med at skabe bedre vaner</span>
+                        og gøre bevægelse til en naturlig del af min hverdag.”
+                    </p>
+
+                    <p class="person">Thomas, 32 år</p>
+
+                    <img src="img/5stjerner-ikon.svg"
+                        class="stjerner"
+                        alt="5 stjerner">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CTA SECTION -->
+        <section class="cta">
+
+            <h2>Klar til at tage hånd om dine rygsmerter?</h2>
+
+            <p>
+                Du behøver ikke tage det første skridt alene.<br>
+                Tal med din læge om SelfBack.
+            </p>
+
+            <a href="https://selfback.app/find-klinik" class="cta-button">
+                Spørg din læge
+                <span>&#8594;</span>
+            </a>
+
+            <p class="tagline">
+                Små skridt. Mere bevægelse. Din hverdag.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-logo">
+            <img src="img/selfback-logo.svg" alt="SelfBack logo">
+        </div>
+
+        <div class="footer-contact">
+            <h3>Kontakt</h3>
+            <p>Kontakt os via selfback.app</p>
+            <p>CVR: 41894334</p>
+        </div>
+
+        <div class="footer-information">
+            <h3>Praktisk information</h3>
+            <a href="https://selfback.app/privatlivspolitik">Privatlivspolitik</a>
+            <a href="https://selfback.app/legal/website-privacy">Cookies og tilgængelighed</a>
+        </div>
+
+        <div class="copyright">
+            <p>© 2027 SelfBack · Alle rettigheder forbeholdes</p>
+        </div>
+
+    </footer>
+
+
+    <!-- POPUP -->
+    <div id="popup" class="popup">
+
+        <div class="popup-indhold">
+
+            <span class="luk-popup">&times;</span>
+
+            <img src="img/mobil-app.png"
+                alt="SelfBack app"
+                class="mobil-mockup">
+
+            <h2>Har du allerede adgang til Selfback?</h2>
+
+            <p>
+                Har du allerede fået et aktiveringslink
+                fra din læge eller klinik, kan du downloade appen
+                og komme i gang med dit personlige forløb.
+            </p>
+
+            <h3>Har du et aktiveringslink?</h3>
+
+            <a href="https://apps.apple.com/dk/app/selfback/id1599252333"
+                target="_blank"
+                class="popup-knap popup-blaa">
+                Download til iphone (App Store)
+            </a>
+
+            <a href="https://play.google.com/store/apps/details?id=dk.selfback.selfback&hl=en-US&pli=1"
+                target="_blank"
+                class="popup-knap popup-blaa">
+                Download til Android (Google Play)
+            </a>
+
+            <h3>Har du ikke et aktiveringslink?</h3>
+
+            <a href="https://selfback.app/find-klinik"
+                target="_blank"
+                class="popup-knap popup-lys">
+                Find en klinik eller kontakt din læge
+            </a>
+
+            <p class="popup-slogan">
+                Små skridt. Mere bevægelse. Din hverdag
+            </p>
+
+        </div>
+
     </div>
-    <h3>Download appen</h3>
-    <p>Hent Selfback på din mobil</p>
-
-</div>
-
-<div class="pil">
-<img src="img/pil.svg" alt="pil-ikon">
-</div>
-
-
-<div class="step2">
-<div class="cirkel">
-    <img src="img/list-ikon.svg" alt="list-billede">
-    </div>
-    <h3>Besvar spørgsmål</h3>
-    <p>Få indsigt i dine rygsmerter</p>
-
-</div>
-
- <div class="pil">
-<img src="img/pil.svg" alt="pil-ikon">
- </div>
-
-    
-<div class="step3">
-<div class="cirkel">
-    <img src="img/vægt-ikon.svg" alt="vægt-billede">
-    </div>
-    <h3>Få din personlige plan</h3>
-    <p>Øvelser og vejledning, der passer til dig</p>
-
-</div>
-
-
-</div>
-</section>
-
-
-
-<section class="brugeroplevelse">
-
-<div class="anbefalings-indhold">
-
-<div class="bruger-billede">
-<img src="img/brugeroplevelse.jpg" alt="brugeroplevelse-billede">
-</div>
-
-
-<div class="anbefalings-tekst">
-<h2>Brugeroplevelse</h2>
-<p>“Jeg er glad for min læge anbefalede mig SelfBack.<span class="ny-linje">
-    Appen har givet mig den støtte og vejledning, jeg</span>
-    <span class="ny-linje"> havde brug for til at håndtere mine rygsmerter.</span> 
-    <span class="ny-linje">Den har hjulpet mig med at skabe bedre vaner</span>
-    og gøre bevægelse til en naturlig del af min hverdag.”</p>
-<p class="person">Thomas, 32 år</p>
-
-
-<img src="img/5stjerner-ikon.svg" class="stjerner" alt="stjerner-ikon">
-</div>
-
-</div>
-</section>
-
-<!-- CTA SECTION -->
-	<section class="cta">
-		<h2>Klar til at tage hånd om dine rygsmerter?</h2>
-		<p>
-			Du behøver ikke tage det første skridt alene.<br>
-			Tal med din læge om SelfBack.
-		</p>
-
-		<a href="https://selfback.app/find-klinik" class="cta-button">
-			Spørg din læge
-			<span>&#8594;</span>
-		</a>
-
-		<p class="tagline">
-			Små skridt. Mere bevægelse. Din hverdag.
-		</p>
-	</section>
-
-</div>
-
-<!-- FOOTER -->
-	<footer class="footer">
-		<div class="footer-logo">
-			<img src="img/selfback-logo.svg" alt="SelfBack logo">
-		</div>
-
-		<div class="footer-contact">
-			<h3>Kontakt</h3>
-			<p>Kontakt os via selfback.app</p>
-			<p>CVR: 41894334</p>
-		</div>
-
-		<div class="footer-information">
-			<h3>Praktisk information</h3>
-			<a href="https://selfback.app/privatlivspolitik">Privatlivspolitik</a>
-			<a href="https://selfback.app/legal/website-privacy">Cookies og tilgængelighed</a>
-		</div>
-
-		<div class="copyright">
-			<p>© 2027 SelfBack · Alle rettigheder forbeholdes</p>
-		</div>
-	</footer>
-
-</body>
-</html>
-
-
-<div id="popup" class="popup">
-
-<div class="popup-indhold">
-
-<span class="luk-popup">&times;</span>
-    <img src="img/mobil-app.png" alt="mobil-app" class="mobil-mockup">
-
-    <h2>Har du allerede adgang til Selfback?</h2>
-    <p>Har du allerede fået et aktiveringslink 
-       fra din læge eller klinik, kan du downloade appen
-       og komme i gang med dit personlige forløb</p>
-
-    <h3>Har du et aktiveringslink?</h3>
-    <a href="https://apps.apple.com/dk/app/selfback/id1599252333" 
-    target="_blank"
-    class="popup-knap popup-blaa">Download til iphone(App Store)</a>
-
-    <a href="https://play.google.com/store/apps/details?id=dk.selfback.selfback&hl=en-US&pli=1"
-    target="_blank"
-    class="popup-knap popup-blaa">Download til Android(Google Play)</a>
-
-
-    <h3>Har du ikke et aktiveringslink?</h3>
-    <a href="https://selfback.app/find-klinik"
-    target="_blank"
-    class="popup-knap popup-lys">Find en klinik eller kontakt din læge</a>
-
-    <p class="popup-slogan">Små skridt. Mere bevægelse. Din hverdag</p>
-
-
-</div>
-</div>
-
 
 </body>
 </html>
