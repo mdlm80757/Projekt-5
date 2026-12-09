@@ -45,7 +45,7 @@ body {
 
 .navigation a:hover,
 .navigation a.active {
-    color: #3285E8;
+    color: #2F80ED;
 }
 
 /* CONTAINER */
@@ -352,7 +352,7 @@ body {
 }
 
 .footer-logo img {
-    width: 120px;
+    width: 150px;
 }
 
 .footer a {
@@ -369,6 +369,7 @@ body {
     text-align: center;
     color: #888888;
 }
+
 
 
 
