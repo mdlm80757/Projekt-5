@@ -257,7 +257,7 @@ body{
     top: 0;
     left: 0;
     width: min(420px, 48%);
-    padding: 12px 18px;
+    padding: 20px 20px;
     background: rgba(234, 244, 255, 0.78);
     z-index: 1;
     border-radius: 8px;
@@ -737,6 +737,167 @@ body{
 
     .copyright {
         grid-column: 1;
+        margin-top: 12px;
+        font-size: 9px;
+    }
+
+    .footer-logo{
+        justify-content:center;
+    }
+
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:40px;
+}
+
+.footer-grid h3{
+    font-size:16.38px;
+}
+
+@media (max-width:900px){
+    .container{
+        width:min(90%, 700px);
+        margin-left:auto;
+        margin-right:auto;
+    }
+
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:100%;
+        right:4%;
+        width:min(280px, 90vw);
+        padding:12px;
+        background:#EAF4FF;
+        flex-direction:column;
+        align-items:stretch;
+        gap:4px;
+        z-index:20;
+        border-radius:12px;
+        box-shadow:0 12px 20px rgba(9,45,80,0.12);
+    }
+
+    .nav-links a{
+        padding:12px;
+        border-radius:8px;
+    }
+
+    .hero img{
+        height:430px;
+    }
+
+    .hero-overlay{
+        left:30px;
+        top:30px;
+        max-width:min(480px, calc(100% - 60px));
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .cert-grid{
+        flex-wrap:wrap;
+        gap:24px;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .result-grid{
+        grid-template-columns:1fr;
+        gap:50px;
+    }
+}
+
+@media (max-width:600px){
+    .logo{
+        font-size:24px;
+    }
+
+    .logo img{
+        height:34px;
+    }
+
+    .hero img{
+        height:520px;
+        object-position:62% center;
+    }
+
+    .hero-overlay{
+        left:20px;
+        right:20px;
+        top:20px;
+        bottom:auto;
+        max-width:none;
+        padding:18px;
+    }
+
+    .hero h1{
+        font-size:32px;
+        margin-top:18px;
+    }
+
+    .certifications,
+    .benefits,
+    .evidence,
+    .recommendation,
+    .results{
+        padding:60px 0;
+    }
+
+    .cert-card{
+        width:100%;
+        max-width:280px;
+    }
+
+    .steps{
+        padding:40px 0 70px;
+    }
+
+    .steps h2,
+    .evidence h2{
+        font-size:30px;
+    }
+
+    .text-box h2{
+        font-size:18px;
+        margin:8px 0;
+    }
+
+    .text-box p{
+        font-size:14px;
+    }
+
+    .step-item,
+    .benefit,
+    .guide-btn{
+        align-items:flex-start;
+    }
+
+    .guide-btn{
+        gap:12px;
+        align-items:center;
+    }
+
+    .text-box{
+        position:static;
+        order:2;
+        width:100%;
+        padding:16px;
+    }
+
+    .doctor-section{
+        display:flex;
+        flex-direction:column;
+    }
+
+    .doctor-section img{
+        order:1;
     }
 
 }
