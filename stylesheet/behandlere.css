@@ -33,8 +33,8 @@ body{
 }
 
 .logo img {
-    width: auto;
-    height: 40px;
+    width: 150px;
+    height: auto;
     display: block;
 }
 
@@ -486,8 +486,8 @@ body{
 
 .footer-logo img {
     display:block;
-    width:auto;
-    height:40px;
+    width:120px;
+    height:auto;
 }
 
 .copyright {
@@ -504,7 +504,6 @@ body{
     .header {
         position: relative;
         z-index: 100;
-        padding: 10px 20px;
     }
 
     .menu-toggle {
@@ -749,12 +748,6 @@ body{
 }
 
 @media (max-width:900px){
-    .container{
-        width:min(90%, 700px);
-        margin-left:auto;
-        margin-right:auto;
-    }
-
     .nav-links{
         display:none;
         position:absolute;
@@ -806,12 +799,10 @@ body{
 }
 
 @media (max-width:600px){
-    .logo{
-        font-size:24px;
-    }
-
-    .logo img{
-        height:34px;
+    .container{
+        width:100%;
+        max-width:100%;
+        margin:0;
     }
 
     .hero img{
@@ -833,40 +824,16 @@ body{
         margin-top:18px;
     }
 
-    .certifications,
-    .benefits,
-    .evidence,
-    .recommendation,
-    .results{
+    .evidence{
         padding:60px 0;
     }
 
-    .cert-card{
-        width:100%;
-        max-width:280px;
-    }
-
-    .steps{
-        padding:40px 0 70px;
-    }
-
-    .steps h2,
     .evidence h2{
         font-size:30px;
     }
 
-    .text-box h2{
-        font-size:18px;
-        margin:8px 0;
-    }
-
-    .text-box p{
-        font-size:14px;
-    }
-
     .step-item,
-    .benefit,
-    .guide-btn{
+    .benefit{
         align-items:flex-start;
     }
 
@@ -891,26 +858,12 @@ body{
         order:1;
     }
 
-    .evidence-content{
-        padding:0;
-    }
-
-    .evidence-image img{
-        max-width:320px;
-    }
-
-    .recommendation h2,
     .results h2,
     .benefits h2{
         font-size:28px;
     }
 
-    .result-grid h3{
-        font-size:56px;
-    }
-
     .footer-grid{
-        text-align:center;
         gap:30px;
     }
 }
