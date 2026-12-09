@@ -146,7 +146,7 @@ body{
 }
 
 .cert-card{
-    width:220px;
+    width:200px;
     height:160px;
     border:4px solid #092D50;
     border-radius:12px;
@@ -165,10 +165,10 @@ body{
 }
 
 .cert-icon-image{
-    display:block;
-    width:32px;
-    height:32px;
-    object-fit:contain;
+
+    width:60px;
+    height:50px;
+  
 }
 
 /* STEPS */
