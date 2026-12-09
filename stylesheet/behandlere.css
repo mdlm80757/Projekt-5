@@ -257,7 +257,6 @@ body{
     top: 0;
     left: 0;
     width: min(420px, 48%);
-    height: auto;
     padding: 12px 18px;
     background: rgba(234, 244, 255, 0.78);
     z-index: 1;
@@ -335,7 +334,6 @@ body{
     max-width:480px;
     padding: 10px;
     text-align: left;
-    margin-left: 0px;
 }
 
 .evidence-content p {
@@ -574,7 +572,6 @@ body{
     }
 
     .hero h1 {
-        font-size: 32px;
         margin-top: 18px;
     }
 
@@ -732,6 +729,10 @@ body{
 
     .footer-logo img {
         margin: auto;
+    }
+
+    .footer {
+        text-align: center;
     }
 
     .copyright {
