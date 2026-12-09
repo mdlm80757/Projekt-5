@@ -676,6 +676,7 @@ body{
     .recommendation p {
         max-width: 280px;
         margin: 12px auto;
+        margin-top: 20px;
         font-size: 14px;
         line-height: 1.5;
     }
@@ -805,6 +806,16 @@ body{
         margin:0;
     }
 
+    .steps .container{
+        width:calc(100% - 32px);
+        margin:0 auto;
+    }
+
+    .benefits .container{
+        width:calc(100% - 32px);
+        margin:0 auto;
+    }
+
     .hero img{
         height:520px;
         object-position:62% center;
@@ -825,11 +836,29 @@ body{
     }
 
     .evidence{
-        padding:60px 0;
+        padding:60px 16px;
     }
 
     .evidence h2{
         font-size:30px;
+    }
+
+    .evidence-content{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        width:100%;
+        max-width:320px;
+        margin:0 auto;
+        text-align:center;
+    }
+
+    .evidence-content p{
+        text-align:center;
+    }
+
+    .evidence-content .btn-outline{
+        align-self:center;
     }
 
     .step-item,
@@ -837,9 +866,33 @@ body{
         align-items:flex-start;
     }
 
+    .step-item{
+        width:100%;
+        min-width:0;
+    }
+
+    .benefit{
+        width:100%;
+    }
+
+    .step-item span{
+        flex-shrink:0;
+    }
+
     .guide-btn{
+        width:100%;
+        min-width:0;
         gap:12px;
         align-items:center;
+        padding:14px;
+    }
+
+    .guide-btn-content{
+        flex:1;
+    }
+
+    .guide-btn > span:last-child{
+        flex-shrink:0;
     }
 
     .text-box{
